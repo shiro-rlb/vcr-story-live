@@ -14,16 +14,18 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Sync participants
+        run: python3 sync_participants.py
       - name: Check live status
         run: python3 check_live.py
       - name: Commit live.json if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add live.json
+          git add live.json participants.json
           if git diff --cached --quiet; then
             echo "no change"
           else
-            git commit -m "update live.json"
+            git commit -m "update live/participants"
             git push
           fi
