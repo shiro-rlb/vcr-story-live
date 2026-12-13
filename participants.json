@@ -1473,9 +1473,9 @@
   "name": "NIRU",
   "affiliation": "個人勢・そのほか",
   "youtube_url": "https://www.youtube.com/@nirunno",
-  "twitch_url": null,
-  "status": "expected",
-  "twitch_login": null,
+  "twitch_url": "https://www.twitch.tv/nniru",
+  "status": "confirmed",
+  "twitch_login": "nniru",
   "youtube_key": "@nirunno",
   "icon_url": "https://yt3.googleusercontent.com/riOUR70jGnqRpS07NaN13Mjk-RILgK1cf9_btaLVCqgx-nU2puNdPBATmggIakJJZ8RhUKiI=s176-c-k-c0x00ffffff-no-rj"
  },
@@ -1524,7 +1524,7 @@
   "affiliation": "カラフルピーチ",
   "youtube_url": "https://www.youtube.com/channel/UCnkcSSZaJR65oidklgCbr_Q",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
   "youtube_key": "UCnkcSSZaJR65oidklgCbr_Q",
   "icon_url": "https://yt3.googleusercontent.com/VRCic36Xjmr6bW5dGAq67ygTqGghz0FEqzvWIYSxBeXcAzHALuPmNqk63BmLVXNEH_93pkMG1Tw=s176-c-k-c0x00ffffff-no-rj"
@@ -1534,7 +1534,7 @@
   "affiliation": "カラフルピーチ",
   "youtube_url": "https://www.youtube.com/channel/UCadU7CHDiaTD-YJTsFx-MvQ",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
   "youtube_key": "UCadU7CHDiaTD-YJTsFx-MvQ",
   "icon_url": "https://yt3.googleusercontent.com/t2T5dZ50itZyf7hScGKkW0v0tSq2Sa--OD3-6oJGUM1dynpSUl7J3hKjv-FwXS7OCeo6CaZC=s176-c-k-c0x00ffffff-no-rj"
@@ -1554,7 +1554,7 @@
   "affiliation": "にじさんじ",
   "youtube_url": "https://www.youtube.com/channel/UCFtyinR2ZdvKK_Xgy07qXUg",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
   "youtube_key": "UCFtyinR2ZdvKK_Xgy07qXUg",
   "icon_url": "https://yt3.googleusercontent.com/4GP_nDLpEDLCaSLH1kvKU07zhf-wuYHyANzRGvDlDE9kU0TSAAq4Zns2bX30HCm9hBfZ9uo79A=s176-c-k-c0x00ffffff-no-rj"
@@ -1574,7 +1574,7 @@
   "affiliation": "インテンション",
   "youtube_url": "https://www.youtube.com/channel/UCReBAqqC-hc9d70gOftfitg",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
   "youtube_key": "UCReBAqqC-hc9d70gOftfitg",
   "icon_url": "https://yt3.googleusercontent.com/ytc/AIdro_lTnGXEv6royKRdDhXvYazNxn_ZFflOnAo6NAoef-0N7g=s176-c-k-c0x00ffffff-no-rj"
@@ -1584,7 +1584,7 @@
   "affiliation": "ネオポルテ",
   "youtube_url": "https://www.youtube.com/channel/UCdVYY2166hyjUAMHwp2almg",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
   "youtube_key": "UCdVYY2166hyjUAMHwp2almg",
   "icon_url": "https://yt3.googleusercontent.com/TmrsPTyZ-wElvGBR49sHd_tSt0q96WdBfiifsFDHfF-sMiLE8hWQ_-Qyz3z9CzGVJwV9RT0l-EM=s176-c-k-c0x00ffffff-no-rj"
@@ -1614,7 +1614,7 @@
   "affiliation": "ななしいんく",
   "youtube_url": "https://www.youtube.com/channel/UC_hjHmi-ODGhHlSzD16p5Pw",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
   "youtube_key": "UC_hjHmi-ODGhHlSzD16p5Pw",
   "icon_url": "https://yt3.googleusercontent.com/HYmX_y6UF25RkLwu8dYZOnk34qUaa0wwcVSGx8s61lFvbQ1WXxLZfjMB_duB3bZbeGtod9Yq4DA=s176-c-k-c0x00ffffff-no-rj"
@@ -1654,7 +1654,7 @@
   "affiliation": "ネオポルテ",
   "youtube_url": "https://www.youtube.com/channel/UCZrYHIPsKhYAXqOls2kQQNQ",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
   "youtube_key": "UCZrYHIPsKhYAXqOls2kQQNQ",
   "icon_url": "https://yt3.googleusercontent.com/T-RZfZZXgxxSWVxobWiA30WeW-SebqLyZzjEhQGRuvNAy2qlT1Luvx05WwKelvTNgrq9KRodaM4=s176-c-k-c0x00ffffff-no-rj"
@@ -1674,7 +1674,7 @@
   "affiliation": "ホロスターズ",
   "youtube_url": "https://www.youtube.com/channel/UCgRqGV1gBf2Esxh0Tz1vxzw",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
   "youtube_key": "UCgRqGV1gBf2Esxh0Tz1vxzw",
   "icon_url": "https://yt3.googleusercontent.com/F8QDMCx8IrRiERV_Aat8HYnDDq8TmIEnquF6Sp8H6T-EuSF29q9Rf0YN57g1Yb6VJETuqkdM=s176-c-k-c0x00ffffff-no-rj"
@@ -1704,14 +1704,14 @@
   "affiliation": "まじめにヤバシティ",
   "youtube_url": null,
   "twitch_url": "https://www.twitch.tv/utu_twich",
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": "utu_twich",
   "youtube_key": null,
   "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e2e1fe12-c654-4d4f-8ae3-18be0fada19d-profile_image-300x300.png"
  },
  {
   "name": "ツキシマごう",
-  "affiliation": null,
+  "affiliation": "警察",
   "youtube_url": "https://www.youtube.com/channel/UC9xwI3wjGVEkE6f_VD5_Xqg",
   "twitch_url": null,
   "status": "confirmed",
@@ -1751,12 +1751,272 @@
  },
  {
   "name": "VaVa",
-  "affiliation": null,
+  "affiliation": "個人勢・そのほか",
   "youtube_url": "https://youtube.com/channel/UCvE_hDrPiQq_V0lugSHw8Cw",
   "twitch_url": "https://www.twitch.tv/vava_cds",
   "status": "confirmed",
   "twitch_login": "vava_cds",
   "youtube_key": "UCvE_hDrPiQq_V0lugSHw8Cw",
   "icon_url": "https://unavatar.io/youtube/UCvE_hDrPiQq_V0lugSHw8Cw"
+ },
+ {
+  "name": "ミン・スゥーハ",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCUtKkGKef8BYMs3h-3zQm9A",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCUtKkGKef8BYMs3h-3zQm9A",
+  "icon_url": "https://yt3.googleusercontent.com/e5PU_lA5Hc9dxAlqHC5TJHabbBkfdLNiuulZj3EGagP_ZaDZH1I9JlvuP94MfjslHdJEuAiUmA=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "不破湊",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC6wvdADTJ88OfIbJYIpAaDA",
+  "icon_url": "https://yt3.googleusercontent.com/ytc/AIdro_k17CVzPDI7wtJ4a74xH2zXKK7pGwbmvf_GSRMqjYsmo_U=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "九里詠太",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCzcuYIyP-1YcXC96t9J5yWQ",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCzcuYIyP-1YcXC96t9J5yWQ",
+  "icon_url": "https://yt3.googleusercontent.com/9NV0KcwHayWromsUAaYtNqh9J0vCdKl3enYGl0TMDkDUqXTWa_svxVfyURM-4DR9W8hM--HEUw=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "椎名唯華",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UC_4tXjqecqox5Uc05ncxpxg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC_4tXjqecqox5Uc05ncxpxg",
+  "icon_url": "https://yt3.googleusercontent.com/ytc/AIdro_lSKtnq1fRJH-om5Pbg4ob1avtD83-LWmF5RdFSucDVy1Q=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "笹木咲",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCoztvTULBYd3WmStqYeoHcA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCoztvTULBYd3WmStqYeoHcA",
+  "icon_url": "https://yt3.googleusercontent.com/lGjrbB1xxZO6b8T7fqVzYJ5PZueT4pGemitpRzuK-q3afjmS_7lDnVGXpV00UK3hyUIqywkcCg=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "赤城ウェン",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UC1vawzfbCnRpHT9SJ5pHlHw",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC1vawzfbCnRpHT9SJ5pHlHw",
+  "icon_url": "https://yt3.googleusercontent.com/WqcOc1fDhtgE2A6eHrZiaOWwNbH7IbaX-nv-PDd1Gk4G41wwKpc0mXCcKIWq_64uLyaGiJsMHQ=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "酒寄颯馬",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCkQ8i_cz0prqdo9jj__L93Q",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCkQ8i_cz0prqdo9jj__L93Q",
+  "icon_url": "https://yt3.googleusercontent.com/jTA-6yaekl4OkLu0_SfvFFh_zxa5Z_CHIWh4yAUy2fGuWtqc7LvymWBRJSRAKHUUvpLalQK0=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "魔界ノりりむ",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UC9EjSJ8pvxtvPdxLOElv73w",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC9EjSJ8pvxtvPdxLOElv73w",
+  "icon_url": "https://yt3.googleusercontent.com/ytc/AIdro_m2c36OHhLH-aa5JcDxz2Sp34CvFAMl4i_nLTR1sQYXUYU=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "常闇トワ",
+  "affiliation": "ホロライブ・ホロスターズ",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/tokoyamitowa_holo",
+  "status": "confirmed",
+  "twitch_login": "tokoyamitowa_holo",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/cee54a83-dba8-4fc9-b0cc-5e40bb8fd514-profile_image-300x300.png"
+ },
+ {
+  "name": "Cpt",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": "https://www.youtube.com/channel/UCB3Sj1L1PacFLSdFwct7faA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCB3Sj1L1PacFLSdFwct7faA",
+  "icon_url": "https://yt3.googleusercontent.com/U0lPNER5qBCetK5VI6PnAeSlOwhINWA-GZMfPeu9i_6KiS7FM6BxlYlwKny1gNxlnW1hGfuILw=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "kinako",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/kinapoppo",
+  "status": "confirmed",
+  "twitch_login": "kinapoppo",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/41657c1a-3b79-44ce-855e-3fa5c2067700-profile_image-300x300.png"
+ },
+ {
+  "name": "わいわい",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/crazyraccoonyy",
+  "status": "confirmed",
+  "twitch_login": "crazyraccoonyy",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ae12385d-d05d-4741-9472-a97cc5148559-profile_image-300x300.png"
+ },
+ {
+  "name": "るぅと",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/channel/UC26AciTXULvcABdrWbaeL8Q",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC26AciTXULvcABdrWbaeL8Q",
+  "icon_url": "https://yt3.googleusercontent.com/ytc/AIdro_nmHdJauZ53rH8ZbAvJ43Q1Q0Fjl3rqaKfoYrHraurpy1Y=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "KAWAII CLUB",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/kawaii_club_0809",
+  "status": "confirmed",
+  "twitch_login": "kawaii_club_0809",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6f54a2e7-b890-4da6-a5ed-36a9d45a755a-profile_image-300x300.png"
+ },
+ {
+  "name": "くろのん",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/kuronon",
+  "status": "confirmed",
+  "twitch_login": "kuronon",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/41cf3f1a-5d94-4363-83c6-a66644b0cbec-profile_image-300x300.png"
+ },
+ {
+  "name": "ぐちつぼ",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCXUSu88rDnrMVWoMTakt_7g",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCXUSu88rDnrMVWoMTakt_7g",
+  "icon_url": "https://yt3.googleusercontent.com/ytc/AIdro_nFaWeW4Na8l0ryvr6nL5wAD7L8aiHdQ8j0y2qRw-TEBw=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "けんつめし",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/kentsumeshi_heyoo",
+  "status": "confirmed",
+  "twitch_login": "kentsumeshi_heyoo",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6ba95d43-1d4e-470d-ad75-5f0a973c1b8b-profile_image-300x300.png"
+ },
+ {
+  "name": "のばまん",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCTW2tw0Mhho72MojB1L48IQ",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCTW2tw0Mhho72MojB1L48IQ",
+  "icon_url": "https://yt3.googleusercontent.com/ytc/AIdro_ktINhECS7mxpHhNWvhGx4CLqG-HwxBKOOgg7DqnKMfNjg=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "やしろあい",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/yasiro_ai",
+  "status": "confirmed",
+  "twitch_login": "yasiro_ai",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c86fcba3-db02-4d3d-b03b-be7cb2960900-profile_image-300x300.png"
+ },
+ {
+  "name": "れいか＠恭チャンネル",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/reika_kyochannel",
+  "status": "confirmed",
+  "twitch_login": "reika_kyochannel",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/760e2255-2796-4158-9ce1-cbfead241e68-profile_image-300x300.png"
+ },
+ {
+  "name": "内田雄馬",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UC7IC_qUh6wjBU4ZJmgYl7Ng",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC7IC_qUh6wjBU4ZJmgYl7Ng",
+  "icon_url": "https://yt3.googleusercontent.com/soF71QOkcdvfwO85p2AeZMC9PA11s8t7iT5KVqUYMLWP9bicmGJOolIBY8D0Jz_kaVxyqD2pvw=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "天唄サウ",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCfn1OyGrBAdX2xVsCb5Uoag",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCfn1OyGrBAdX2xVsCb5Uoag",
+  "icon_url": "https://yt3.googleusercontent.com/KuDmJxrSryEH71SFcQ9U9CaA-k8p_Py9MMmhS3be1ESn4NaUhEyFOOEWAElaI6xZB1iyMy9m_w=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "映刻ネマ",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCSNJ2VOS5KDdxBoOSefWRsQ",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCSNJ2VOS5KDdxBoOSefWRsQ",
+  "icon_url": "https://yt3.googleusercontent.com/chzeYXhkzakVn0blAYIsCEX9Y-DAv74dDlsm4lT2kHBW4RmOJgOJHTN0tJs7MN8HRj7vWXh4=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "空跳つもり",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCjV8_1sCleLLBeWfV2hZlkw",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCjV8_1sCleLLBeWfV2hZlkw",
+  "icon_url": "https://yt3.googleusercontent.com/YLVUZ7BYpCtVS1fnivRBWCGebWxT-6T1NanuhqT87-dkCWE8BBiHhXJ8PP9KB0UKifn69Dp3kA=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "薬師寺メイ",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCNq37pVHPznImaa2KcBGI_A",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCNq37pVHPznImaa2KcBGI_A",
+  "icon_url": "https://yt3.googleusercontent.com/pGH8fspEC-N1cZK4JRcb6OMuUFbDJzEJ8whW-e61ijG3svmU-JU3fYYzxNTdtUnCNxwOhK1f=s176-c-k-c0x00ffffff-no-rj"
+ },
+ {
+  "name": "酢酸かのん",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCQz5mRHdiwt7NrS9tc4D1Dg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCQz5mRHdiwt7NrS9tc4D1Dg",
+  "icon_url": "https://yt3.googleusercontent.com/_FFsDEYcOzQAvH_8_25qKfAc-Q8PEKfZNr-f9lPwRPUCo5ydB7KwDPk74HT1b3i9Y_os9CXgbQ=s176-c-k-c0x00ffffff-no-rj"
  }
 ]
