@@ -530,13 +530,13 @@
   "icon_url": "https://unavatar.io/youtube/UCtoR8l7GGoq-PY9sT8qkOYQ"
  },
  {
-  "name": "SHAKA",
+  "name": "釈迦（SHAKA）",
   "affiliation": "RIDDLE・ZETA DIVISION",
-  "youtube_url": null,
+  "youtube_url": "https://www.youtube.com/@SHAKAch",
   "twitch_url": "https://www.twitch.tv/fps_shaka",
   "status": "confirmed",
   "twitch_login": "fps_shaka",
-  "youtube_key": null,
+  "youtube_key": "@SHAKAch",
   "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d8a3e3e9-f70a-4634-bd59-b4a1cab834de-profile_image-300x300.png"
  },
  {
@@ -1080,16 +1080,6 @@
   "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1635b43-df04-41c4-af87-18dac1be1f38-profile_image-300x300.png"
  },
  {
-  "name": "Yuhi",
-  "affiliation": "個人勢・そのほかのストリーマー",
-  "youtube_url": "https://www.youtube.com/@yuhiadc9048",
-  "twitch_url": "https://www.twitch.tv/yuhilolz",
-  "status": "confirmed",
-  "twitch_login": "yuhilolz",
-  "youtube_key": "@yuhiadc9048",
-  "icon_url": "https://unavatar.io/youtube/@yuhiadc9048"
- },
- {
   "name": "marunnn",
   "affiliation": "個人勢・そのほかのストリーマー",
   "youtube_url": "https://www.youtube.com/@marunnn",
@@ -1492,10 +1482,10 @@
  {
   "name": "Rainbrain",
   "affiliation": "個人勢・そのほか",
-  "youtube_url": "https://www.youtube.com/c/Rainbrain",
-  "twitch_url": null,
-  "status": "expected",
-  "twitch_login": null,
+  "youtube_url": "https://www.youtube.com/@Rainbrain",
+  "twitch_url": "https://www.twitch.tv/rainbrain",
+  "status": "confirmed",
+  "twitch_login": "rainbrain",
   "youtube_key": "@Rainbrain",
   "icon_url": "https://unavatar.io/youtube/@Rainbrain"
  },
@@ -1522,12 +1512,12 @@
  {
   "name": "うるか",
   "affiliation": "Crazy Raccoon",
-  "youtube_url": "https://www.youtube.com/channel/UChrTMfNcD1eN2ENGWBD7lUQ",
-  "twitch_url": null,
-  "status": "expected",
-  "twitch_login": null,
-  "youtube_key": "UChrTMfNcD1eN2ENGWBD7lUQ",
-  "icon_url": "https://unavatar.io/youtube/UChrTMfNcD1eN2ENGWBD7lUQ"
+  "youtube_url": "https://youtube.com/@CR_uruca",
+  "twitch_url": "https://twitch.tv/ow_uruca",
+  "status": "confirmed",
+  "twitch_login": "ow_uruca",
+  "youtube_key": "@CR_uruca",
+  "icon_url": "https://unavatar.io/youtube/@CR_uruca"
  },
  {
   "name": "えと",
@@ -1554,7 +1544,7 @@
   "affiliation": "にじさんじ",
   "youtube_url": "https://www.youtube.com/channel/UCmZ1Rbthn-6Jm_qOGjYsh5A",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
   "youtube_key": "UCmZ1Rbthn-6Jm_qOGjYsh5A",
   "icon_url": "https://unavatar.io/youtube/UCmZ1Rbthn-6Jm_qOGjYsh5A"
@@ -1572,12 +1562,12 @@
  {
   "name": "レグルシュ・ライオンハート",
   "affiliation": "のりプロ",
-  "youtube_url": "https://www.youtube.com/channel/UCuycJ_IsA5ESbTYhe05ozqQ",
-  "twitch_url": null,
-  "status": "expected",
-  "twitch_login": null,
-  "youtube_key": "UCuycJ_IsA5ESbTYhe05ozqQ",
-  "icon_url": "https://unavatar.io/youtube/UCuycJ_IsA5ESbTYhe05ozqQ"
+  "youtube_url": "https://www.youtube.com/@%E3%83%AC%E3%82%B0%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%88Ch",
+  "twitch_url": "https://www.twitch.tv/reglushlionheart",
+  "status": "confirmed",
+  "twitch_login": "reglushlionheart",
+  "youtube_key": "@%E3%83%AC%E3%82%B0%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%88Ch",
+  "icon_url": "https://unavatar.io/youtube/@%E3%83%AC%E3%82%B0%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%88Ch"
  },
  {
   "name": "中村悠一",
@@ -1612,12 +1602,12 @@
  {
   "name": "如月れん",
   "affiliation": "ぶいすぽっ！",
-  "youtube_url": "https://www.youtube.com/channel/UCGWa1dMU_sDCaRQjdabsVgg",
-  "twitch_url": null,
-  "status": "expected",
-  "twitch_login": null,
-  "youtube_key": "UCGWa1dMU_sDCaRQjdabsVgg",
-  "icon_url": "https://unavatar.io/youtube/UCGWa1dMU_sDCaRQjdabsVgg"
+  "youtube_url": "https://www.youtube.com/@ren_kisaragi__",
+  "twitch_url": "https://www.twitch.tv/ren_kisaragi__",
+  "status": "confirmed",
+  "twitch_login": "ren_kisaragi__",
+  "youtube_key": "@ren_kisaragi__",
+  "icon_url": "https://unavatar.io/youtube/@ren_kisaragi__"
  },
  {
   "name": "家入ポポ",
@@ -1632,10 +1622,10 @@
  {
   "name": "平岩康佑",
   "affiliation": "ODYSSEY",
-  "youtube_url": "https://www.youtube.com/channel/UCWRv0opKmUbsNmcjwRtfC0w",
-  "twitch_url": null,
-  "status": "expected",
-  "twitch_login": null,
+  "youtube_url": "https://youtube.com/channel/UCWRv0opKmUbsNmcjwRtfC0w",
+  "twitch_url": "https://www.twitch.tv/khiraiwa777",
+  "status": "confirmed",
+  "twitch_login": "khiraiwa777",
   "youtube_key": "UCWRv0opKmUbsNmcjwRtfC0w",
   "icon_url": "https://unavatar.io/youtube/UCWRv0opKmUbsNmcjwRtfC0w"
  },
@@ -1692,19 +1682,19 @@
  {
   "name": "葛葉",
   "affiliation": "にじさんじ",
-  "youtube_url": "https://www.youtube.com/channel/UCSFCh5NL4qXrAy9u-u2lX3g",
+  "youtube_url": "https://www.youtube.com/@Kuzuha",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
-  "youtube_key": "UCSFCh5NL4qXrAy9u-u2lX3g",
-  "icon_url": "https://unavatar.io/youtube/UCSFCh5NL4qXrAy9u-u2lX3g"
+  "youtube_key": "@Kuzuha",
+  "icon_url": "https://unavatar.io/youtube/@Kuzuha"
  },
  {
   "name": "那和ツムグ",
   "affiliation": "YUMENOS",
   "youtube_url": "https://www.youtube.com/@tsumugu_nawa",
   "twitch_url": null,
-  "status": "expected",
+  "status": "confirmed",
   "twitch_login": null,
   "youtube_key": "@tsumugu_nawa",
   "icon_url": "https://unavatar.io/youtube/@tsumugu_nawa"
@@ -1730,76 +1720,6 @@
   "icon_url": "https://unavatar.io/youtube/UC9xwI3wjGVEkE6f_VD5_Xqg"
  },
  {
-  "name": "如月れん",
-  "affiliation": null,
-  "youtube_url": "https://www.youtube.com/@ren_kisaragi__",
-  "twitch_url": "https://www.twitch.tv/ren_kisaragi__",
-  "status": "confirmed",
-  "twitch_login": "ren_kisaragi__",
-  "youtube_key": "@ren_kisaragi__",
-  "icon_url": "https://unavatar.io/youtube/@ren_kisaragi__"
- },
- {
-  "name": "釈迦",
-  "affiliation": null,
-  "youtube_url": "https://www.youtube.com/@SHAKAch",
-  "twitch_url": "https://www.twitch.tv/fps_shaka",
-  "status": "confirmed",
-  "twitch_login": "fps_shaka",
-  "youtube_key": "@SHAKAch",
-  "icon_url": "https://unavatar.io/youtube/@SHAKAch"
- },
- {
-  "name": "うるか",
-  "affiliation": null,
-  "youtube_url": "https://youtube.com/@CR_uruca",
-  "twitch_url": "https://twitch.tv/ow_uruca",
-  "status": "confirmed",
-  "twitch_login": "ow_uruca",
-  "youtube_key": "@CR_uruca",
-  "icon_url": "https://unavatar.io/youtube/@CR_uruca"
- },
- {
-  "name": "那和ツムグ",
-  "affiliation": null,
-  "youtube_url": "https://www.youtube.com/@tsumugu_nawa",
-  "twitch_url": null,
-  "status": "confirmed",
-  "twitch_login": null,
-  "youtube_key": "@tsumugu_nawa",
-  "icon_url": "https://unavatar.io/youtube/@tsumugu_nawa"
- },
- {
-  "name": "レグルシュ・ライオンハート",
-  "affiliation": null,
-  "youtube_url": "https://www.youtube.com/@%E3%83%AC%E3%82%B0%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%88Ch",
-  "twitch_url": "https://www.twitch.tv/reglushlionheart",
-  "status": "confirmed",
-  "twitch_login": "reglushlionheart",
-  "youtube_key": "@%E3%83%AC%E3%82%B0%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%88Ch",
-  "icon_url": "https://unavatar.io/youtube/@%E3%83%AC%E3%82%B0%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%88Ch"
- },
- {
-  "name": "平岩康佑",
-  "affiliation": null,
-  "youtube_url": "https://youtube.com/channel/UCWRv0opKmUbsNmcjwRtfC0w",
-  "twitch_url": "https://www.twitch.tv/khiraiwa777",
-  "status": "confirmed",
-  "twitch_login": "khiraiwa777",
-  "youtube_key": "UCWRv0opKmUbsNmcjwRtfC0w",
-  "icon_url": "https://unavatar.io/youtube/UCWRv0opKmUbsNmcjwRtfC0w"
- },
- {
-  "name": "Rainbrain",
-  "affiliation": null,
-  "youtube_url": "https://www.youtube.com/@Rainbrain",
-  "twitch_url": "https://www.twitch.tv/rainbrain",
-  "status": "confirmed",
-  "twitch_login": "rainbrain",
-  "youtube_key": "@Rainbrain",
-  "icon_url": "https://unavatar.io/youtube/@Rainbrain"
- },
- {
   "name": "赤見かるび",
   "affiliation": null,
   "youtube_url": "https://www.youtube.com/@AkamiKarubi",
@@ -1818,26 +1738,6 @@
   "twitch_login": null,
   "youtube_key": "UChKXd7oqD18qiIYBoRIHTlw",
   "icon_url": "https://unavatar.io/youtube/UChKXd7oqD18qiIYBoRIHTlw"
- },
- {
-  "name": "イブラヒム",
-  "affiliation": null,
-  "youtube_url": "https://www.youtube.com/channel/UCmZ1Rbthn-6Jm_qOGjYsh5A",
-  "twitch_url": null,
-  "status": "confirmed",
-  "twitch_login": null,
-  "youtube_key": "UCmZ1Rbthn-6Jm_qOGjYsh5A",
-  "icon_url": "https://unavatar.io/youtube/UCmZ1Rbthn-6Jm_qOGjYsh5A"
- },
- {
-  "name": "葛葉",
-  "affiliation": null,
-  "youtube_url": "https://www.youtube.com/@Kuzuha",
-  "twitch_url": null,
-  "status": "confirmed",
-  "twitch_login": null,
-  "youtube_key": "@Kuzuha",
-  "icon_url": "https://unavatar.io/youtube/@Kuzuha"
  },
  {
   "name": "nqrse",
