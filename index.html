@@ -84,7 +84,7 @@ function card(p){
     (isLive ? '<span class="badge">LIVE</span>' : '') +
     (p.status === 'expected' ? '<span class="expected">登場期待</span>' : '') +
     '<a class="main" href="' + mainUrl(p) + '" target="_blank" rel="noopener">' +
-    '<img loading="lazy" src="' + (p.icon_url || '') + '" alt="" onerror="this.style.visibility=\'hidden\'">' +
+    '<img loading="lazy" referrerpolicy="no-referrer" src="' + (p.icon_url || '') + '" alt="" onerror="if(!this.dataset.r&&' + (p.youtube_key ? 'true' : 'false') + '){this.dataset.r=1;this.src=\'https://unavatar.io/youtube/' + (p.youtube_key || '') + '\'}else{this.style.visibility=\'hidden\'}">' +
     '<div class="name"></div><div class="aff"></div></a>' +
     '<div class="links">' +
     (p.youtube_url ? '<a class="yt' + (ytOn ? ' on' : '') + '" href="' + (ytOn || p.youtube_url) + '" target="_blank" rel="noopener">YouTube</a>' : '') +
