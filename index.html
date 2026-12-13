@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VCR STORY 参加者配信一覧（非公式）</title>
+<meta name="description" content="VCR STORY（VAULTROOM×Crazy Raccoon スト鯖）参加者の配信先一覧。今配信中の人が分かります。非公式ファンサイト。">
+<style>
+:root{--bg:#0f1117;--card:#1a1e29;--card-live:#232030;--text:#e8eaf2;--muted:#9aa3b8;--accent:#ff4655;--yt:#ff0033;--tw:#9146ff;--border:#2a3042}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif}
+header{padding:20px 16px 8px;max-width:1200px;margin:0 auto}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:13px;line-height:1.6}
+.controls{position:sticky;top:0;background:rgba(15,17,23,.95);backdrop-filter:blur(6px);padding:10px 16px;z-index:10;border-bottom:1px solid var(--border)}
+.controls-inner{max-width:1200px;margin:0 auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=search],select{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:14px}
+input[type=search]{flex:1;min-width:140px}
+.live-count{font-size:14px;font-weight:700;color:var(--accent)}
+.updated{font-size:12px;color:var(--muted)}
+main{max-width:1200px;margin:0 auto;padding:16px}
+h2{font-size:16px;margin:18px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 8px;text-align:center;position:relative}
+.card.live{background:var(--card-live);border-color:var(--accent)}
+.card img{width:64px;height:64px;border-radius:50%;object-fit:cover;background:#333}
+.card .name{font-size:13px;font-weight:700;margin:8px 0 2px;word-break:break-all}
+.card .aff{font-size:11px;color:var(--muted);min-height:14px}
+.badge{position:absolute;top:8px;left:8px;background:var(--accent);color:#fff;font-size:10px;font-weight:800;padding:2px 7px;border-radius:99px;letter-spacing:.05em}
+.expected{position:absolute;top:8px;right:8px;background:#3a4157;color:#cfd6ea;font-size:10px;padding:2px 7px;border-radius:99px}
+.links{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.links a{font-size:11px;font-weight:700;text-decoration:none;color:#fff;padding:4px 10px;border-radius:99px;opacity:.55}
+.links a.on{opacity:1}
+.links a.yt{background:var(--yt)}
+.links a.tw{background:var(--tw)}
+a.main{display:block;color:inherit;text-decoration:none}
+footer{max-width:1200px;margin:0 auto;padding:16px 16px 40px;color:var(--muted);font-size:12px;line-height:1.8}
+footer a{color:#8ab4ff}
+.empty{color:var(--muted);padding:24px;text-align:center}
+@media(max-width:480px){.grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}.card img{width:52px;height:52px}}
+</style>
+</head>
+<body>
+<header>
+<h1>VCR STORY 参加者配信一覧（非公式）</h1>
+<div class="sub">VAULTROOM × Crazy Raccoon のスト鯖「VCR STORY」（2026年12月13日開幕）の参加者と配信先の一覧です。アイコンを押すと、配信中ならその配信へ、そうでなければチャンネルへ飛びます。公式サイトではありません。</div>
+</header>
+<div class="controls"><div class="controls-inner">
+<span class="live-count" id="liveCount">配信中 …</span>
+<input type="search" id="q" placeholder="名前で検索">
+<select id="affFilter"><option value="">所属：すべて</option></select>
+<label style="font-size:13px"><input type="checkbox" id="liveOnly"> 配信中のみ</label>
+<span class="updated" id="updated"></span>
+</div></div>
+<main>
+<h2 id="liveHead">🔴 今配信中</h2>
+<div class="grid" id="liveGrid"></div>
+<h2 id="allHead">参加者一覧</h2>
+<div class="grid" id="allGrid"></div>
+<div class="empty" id="empty" hidden>該当する参加者がいません</div>
+</main>
+<footer>
+<p>配信中判定は約10分おきに自動更新しています（Twitch／YouTubeともページ確認による判定のため、開始・終了直後は数分の遅れや誤判定があり得ます）。「登場期待」は参加表明・配信がまだ確認できていないメンバーです。</p>
+<p>参加者情報の出典：<a href="https://cf-room.com/vcr-story/" target="_blank" rel="noopener">CF/Room「VCR STORY参加者一覧」</a>／<a href="https://yuruge.jp/article/vcr-story-participants" target="_blank" rel="noopener">ゆるゲー「VCR STORY参加者まとめ」</a>。主催による公式の参加者一覧は発表されていません。アイコンは各チャンネルのプロフィール画像です。</p>
+<p>本サイトは非公式のファンサイトであり、VAULTROOM・Crazy Raccoon・各参加者とは関係ありません。</p>
+</footer>
+<script>
+let participants = [], live = {};
+const $ = id => document.getElementById(id);
+
+function mainUrl(p){
+  const l = live[p.name];
+  if (l && l.youtube) return l.youtube;
+  if (l && l.twitch) return p.twitch_url;
+  return p.youtube_url || p.twitch_url;
+}
+function card(p){
+  const l = live[p.name];
+  const isLive = !!l;
+  const el = document.createElement('div');
+  el.className = 'card' + (isLive ? ' live' : '');
+  const ytOn = l && l.youtube, twOn = l && l.twitch;
+  el.innerHTML =
+    (isLive ? '<span class="badge">LIVE</span>' : '') +
+    (p.status === 'expected' ? '<span class="expected">登場期待</span>' : '') +
+    '<a class="main" href="' + mainUrl(p) + '" target="_blank" rel="noopener">' +
+    '<img loading="lazy" src="' + (p.icon_url || '') + '" alt="" onerror="this.style.visibility=\'hidden\'">' +
+    '<div class="name"></div><div class="aff"></div></a>' +
+    '<div class="links">' +
+    (p.youtube_url ? '<a class="yt' + (ytOn ? ' on' : '') + '" href="' + (ytOn || p.youtube_url) + '" target="_blank" rel="noopener">YouTube</a>' : '') +
+    (p.twitch_url ? '<a class="tw' + (twOn ? ' on' : '') + '" href="' + p.twitch_url + '" target="_blank" rel="noopener">Twitch</a>' : '') +
+    '</div>';
+  el.querySelector('.name').textContent = p.name;
+  el.querySelector('.aff').textContent = p.affiliation || '';
+  return el;
+}
+function render(){
+  const q = $('q').value.trim().toLowerCase();
+  const aff = $('affFilter').value;
+  const liveOnly = $('liveOnly').checked;
+  const match = p =>
+    (!q || p.name.toLowerCase().includes(q)) &&
+    (!aff || p.affiliation === aff) &&
+    (!liveOnly || live[p.name]);
+  const liveList = participants.filter(p => live[p.name] && match(p));
+  const rest = participants.filter(p => !live[p.name] && match(p));
+  const lg = $('liveGrid'), ag = $('allGrid');
+  lg.innerHTML = ''; ag.innerHTML = '';
+  liveList.forEach(p => lg.appendChild(card(p)));
+  rest.forEach(p => ag.appendChild(card(p)));
+  $('liveHead').style.display = liveList.length ? '' : 'none';
+  $('allHead').style.display = rest.length ? '' : 'none';
+  $('empty').hidden = (liveList.length + rest.length) > 0;
+  const totalLive = participants.filter(p => live[p.name]).length;
+  $('liveCount').textContent = '配信中 ' + totalLive + ' 人 / 全 ' + participants.length + ' 人';
+}
+async function loadLive(){
+  try{
+    const r = await fetch('live.json?t=' + Date.now());
+    const d = await r.json();
+    live = d.live || {};
+    if (d.updated_at){
+      const t = new Date(d.updated_at);
+      $('updated').textContent = '判定更新 ' + t.toLocaleTimeString('ja-JP',{hour:'2-digit',minute:'2-digit'});
+    }
+  }catch(e){}
+  render();
+}
+async function init(){
+  const r = await fetch('participants.json');
+  participants = await r.json();
+  const affs = [...new Set(participants.map(p => p.affiliation).filter(Boolean))];
+  affs.forEach(a => {
+    const o = document.createElement('option');
+    o.value = a; o.textContent = a;
+    $('affFilter').appendChild(o);
+  });
+  ['q','affFilter','liveOnly'].forEach(id => $(id).addEventListener('input', render));
+  await loadLive();
+  setInterval(loadLive, 180000);
+}
+init();
+</script>
+</body>
+</html>

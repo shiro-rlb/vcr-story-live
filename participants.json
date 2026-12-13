@@ -1,0 +1,1862 @@
+[
+ {
+  "name": "Meloco Kyoran",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UChKXd7oqD18qiIYBoRIHTlw",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UChKXd7oqD18qiIYBoRIHTlw",
+  "icon_url": "https://unavatar.io/youtube/UChKXd7oqD18qiIYBoRIHTlw"
+ },
+ {
+  "name": "エクス・アルビオ",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCIytNcoz4pWzXfLda0DoULQ",
+  "twitch_url": "https://www.twitch.tv/exalbio_2434",
+  "status": "confirmed",
+  "twitch_login": "exalbio_2434",
+  "youtube_key": "UCIytNcoz4pWzXfLda0DoULQ",
+  "icon_url": "https://unavatar.io/youtube/UCIytNcoz4pWzXfLda0DoULQ"
+ },
+ {
+  "name": "ハユン",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCrhhJPNsOqzNIkUfTABoSpg",
+  "twitch_url": "https://twitch.tv/hayun2434",
+  "status": "confirmed",
+  "twitch_login": "hayun2434",
+  "youtube_key": "UCrhhJPNsOqzNIkUfTABoSpg",
+  "icon_url": "https://unavatar.io/youtube/UCrhhJPNsOqzNIkUfTABoSpg"
+ },
+ {
+  "name": "ローレン・イロアス",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCgmFrRcyH7d1zR9sIVQhFow",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCgmFrRcyH7d1zR9sIVQhFow",
+  "icon_url": "https://unavatar.io/youtube/UCgmFrRcyH7d1zR9sIVQhFow"
+ },
+ {
+  "name": "伊波ライ",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCz89MGFBrAqwJ5xMr5weSuA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCz89MGFBrAqwJ5xMr5weSuA",
+  "icon_url": "https://unavatar.io/youtube/UCz89MGFBrAqwJ5xMr5weSuA"
+ },
+ {
+  "name": "千凛あゆむ",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UC5Qv2tPOI38OcnqOdUKkn7Q",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC5Qv2tPOI38OcnqOdUKkn7Q",
+  "icon_url": "https://unavatar.io/youtube/UC5Qv2tPOI38OcnqOdUKkn7Q"
+ },
+ {
+  "name": "叢雲カゲツ",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UChdY64fJb14Nfnbs8EGdQig",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UChdY64fJb14Nfnbs8EGdQig",
+  "icon_url": "https://unavatar.io/youtube/UChdY64fJb14Nfnbs8EGdQig"
+ },
+ {
+  "name": "叶",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCspv01oxUFf_MTSipURRhkA",
+  "twitch_url": "https://www.twitch.tv/kanae_2434",
+  "status": "confirmed",
+  "twitch_login": "kanae_2434",
+  "youtube_key": "UCspv01oxUFf_MTSipURRhkA",
+  "icon_url": "https://unavatar.io/youtube/UCspv01oxUFf_MTSipURRhkA"
+ },
+ {
+  "name": "塚原大地",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/@TsukaharaDaichi_Y4T4",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@TsukaharaDaichi_Y4T4",
+  "icon_url": "https://unavatar.io/youtube/@TsukaharaDaichi_Y4T4"
+ },
+ {
+  "name": "小柳ロウ",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UC6WFKwYptsxVue56Lx218vg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC6WFKwYptsxVue56Lx218vg",
+  "icon_url": "https://unavatar.io/youtube/UC6WFKwYptsxVue56Lx218vg"
+ },
+ {
+  "name": "鷹宮リオン",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCV5ZZlLjk5MKGg3L0n0vbzw",
+  "twitch_url": "https://www.twitch.tv/takamiyarion",
+  "status": "confirmed",
+  "twitch_login": "takamiyarion",
+  "youtube_key": "UCV5ZZlLjk5MKGg3L0n0vbzw",
+  "icon_url": "https://unavatar.io/youtube/UCV5ZZlLjk5MKGg3L0n0vbzw"
+ },
+ {
+  "name": "一ノ瀬うるは",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UC5LyYg6cCA4yHEYvtUsir3g",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC5LyYg6cCA4yHEYvtUsir3g",
+  "icon_url": "https://unavatar.io/youtube/UC5LyYg6cCA4yHEYvtUsir3g"
+ },
+ {
+  "name": "兎咲ミミ",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCnvVG9RbOW3J6Ifqo-zKLiw",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCnvVG9RbOW3J6Ifqo-zKLiw",
+  "icon_url": "https://unavatar.io/youtube/UCnvVG9RbOW3J6Ifqo-zKLiw"
+ },
+ {
+  "name": "千燈ゆうひ",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCuDY3ibSP2MFRgf7eo3cojg",
+  "twitch_url": "https://twitch.tv/yuhilolz",
+  "status": "confirmed",
+  "twitch_login": "yuhilolz",
+  "youtube_key": "UCuDY3ibSP2MFRgf7eo3cojg",
+  "icon_url": "https://unavatar.io/youtube/UCuDY3ibSP2MFRgf7eo3cojg"
+ },
+ {
+  "name": "橘ひなの",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCvUc0m317LWTTPZoBQV479A",
+  "twitch_url": "https://twitch.tv/hinanotachiba7",
+  "status": "confirmed",
+  "twitch_login": "hinanotachiba7",
+  "youtube_key": "UCvUc0m317LWTTPZoBQV479A",
+  "icon_url": "https://unavatar.io/youtube/UCvUc0m317LWTTPZoBQV479A"
+ },
+ {
+  "name": "白波らむね",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/ramuneshiranami",
+  "status": "confirmed",
+  "twitch_login": "ramuneshiranami",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8e3eb29d-ea92-4268-84b6-12c3384c834b-profile_image-300x300.png"
+ },
+ {
+  "name": "神成きゅぴ",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCMp55EbT_ZlqiMS3lCj01BQ",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCMp55EbT_ZlqiMS3lCj01BQ",
+  "icon_url": "https://unavatar.io/youtube/UCMp55EbT_ZlqiMS3lCj01BQ"
+ },
+ {
+  "name": "空澄セナ",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCF_U2GCKHvDz52jWdizppIA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCF_U2GCKHvDz52jWdizppIA",
+  "icon_url": "https://unavatar.io/youtube/UCF_U2GCKHvDz52jWdizppIA"
+ },
+ {
+  "name": "紫宮るな",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCD5W21JqNMv_tV9nfjvF9sw",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCD5W21JqNMv_tV9nfjvF9sw",
+  "icon_url": "https://unavatar.io/youtube/UCD5W21JqNMv_tV9nfjvF9sw"
+ },
+ {
+  "name": "花芽なずな",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCiMG6VdScBabPhJ1ZtaVmbw",
+  "twitch_url": "https://twitch.tv/nazunakaga",
+  "status": "confirmed",
+  "twitch_login": "nazunakaga",
+  "youtube_key": "UCiMG6VdScBabPhJ1ZtaVmbw",
+  "icon_url": "https://unavatar.io/youtube/UCiMG6VdScBabPhJ1ZtaVmbw"
+ },
+ {
+  "name": "英リサ",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCurEA8YoqFwimJcAuSHU0MQ",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCurEA8YoqFwimJcAuSHU0MQ",
+  "icon_url": "https://unavatar.io/youtube/UCurEA8YoqFwimJcAuSHU0MQ"
+ },
+ {
+  "name": "藍沢エマ",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCPkKpOHxEDcwmUAnRpIu-Ng",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+  "icon_url": "https://unavatar.io/youtube/UCPkKpOHxEDcwmUAnRpIu-Ng"
+ },
+ {
+  "name": "蝶屋はなび",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/@HanabiChoya",
+  "twitch_url": "https://twitch.tv/choyahanabi",
+  "status": "confirmed",
+  "twitch_login": "choyahanabi",
+  "youtube_key": "@HanabiChoya",
+  "icon_url": "https://unavatar.io/youtube/@HanabiChoya"
+ },
+ {
+  "name": "銀城サイネ",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/@saine_ginjo",
+  "twitch_url": "https://twitch.tv/saineginjo",
+  "status": "confirmed",
+  "twitch_login": "saineginjo",
+  "youtube_key": "@saine_ginjo",
+  "icon_url": "https://unavatar.io/youtube/@saine_ginjo"
+ },
+ {
+  "name": "夜乃くろむ",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCX4WL24YEOUYd7qDsFSLDOw",
+  "twitch_url": "https://twitch.tv/kuromuyano",
+  "status": "confirmed",
+  "twitch_login": "kuromuyano",
+  "youtube_key": "UCX4WL24YEOUYd7qDsFSLDOw",
+  "icon_url": "https://unavatar.io/youtube/UCX4WL24YEOUYd7qDsFSLDOw"
+ },
+ {
+  "name": "日裏クロ",
+  "affiliation": "ネオポルテ",
+  "youtube_url": "https://www.youtube.com/channel/UCElYE3bfzjjmJ9xwjvro9Yw",
+  "twitch_url": "https://www.twitch.tv/hiurakuro",
+  "status": "confirmed",
+  "twitch_login": "hiurakuro",
+  "youtube_key": "UCElYE3bfzjjmJ9xwjvro9Yw",
+  "icon_url": "https://unavatar.io/youtube/UCElYE3bfzjjmJ9xwjvro9Yw"
+ },
+ {
+  "name": "柊ツルギ",
+  "affiliation": "ネオポルテ",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/hiiragitsurugi",
+  "status": "confirmed",
+  "twitch_login": "hiiragitsurugi",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8f077ace-48ff-4f3a-b8b6-17fb13bc90b5-profile_image-300x300.png"
+ },
+ {
+  "name": "渋谷ハル",
+  "affiliation": "ネオポルテ",
+  "youtube_url": "https://www.youtube.com/channel/UChLfthKoUV502J7gU9STArg",
+  "twitch_url": "https://www.twitch.tv/shibuyahal",
+  "status": "confirmed",
+  "twitch_login": "shibuyahal",
+  "youtube_key": "UChLfthKoUV502J7gU9STArg",
+  "icon_url": "https://unavatar.io/youtube/UChLfthKoUV502J7gU9STArg"
+ },
+ {
+  "name": "瀬尾カザリ",
+  "affiliation": "ネオポルテ",
+  "youtube_url": "https://www.youtube.com/channel/UCNGMMdEgYIUR6rC44v9aZ8w",
+  "twitch_url": "https://www.twitch.tv/ceokazari",
+  "status": "confirmed",
+  "twitch_login": "ceokazari",
+  "youtube_key": "UCNGMMdEgYIUR6rC44v9aZ8w",
+  "icon_url": "https://unavatar.io/youtube/UCNGMMdEgYIUR6rC44v9aZ8w"
+ },
+ {
+  "name": "緋月ゆい",
+  "affiliation": "ネオポルテ",
+  "youtube_url": "https://www.youtube.com/channel/UCuk7vapXKckSw6yCGGDspDg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCuk7vapXKckSw6yCGGDspDg",
+  "icon_url": "https://unavatar.io/youtube/UCuk7vapXKckSw6yCGGDspDg"
+ },
+ {
+  "name": "鬼ヶ谷テン",
+  "affiliation": "ネオポルテ",
+  "youtube_url": "https://www.youtube.com/channel/UCv3EicDtxObcZZmnFcHvNnw",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCv3EicDtxObcZZmnFcHvNnw",
+  "icon_url": "https://unavatar.io/youtube/UCv3EicDtxObcZZmnFcHvNnw"
+ },
+ {
+  "name": "心白てと",
+  "affiliation": "ネオポルテ",
+  "youtube_url": "https://www.youtube.com/channel/UCEtUOMEAuAMz8dor89rt2RA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCEtUOMEAuAMz8dor89rt2RA",
+  "icon_url": "https://unavatar.io/youtube/UCEtUOMEAuAMz8dor89rt2RA"
+ },
+ {
+  "name": "アステル・レダ",
+  "affiliation": "ホロライブ・ホロスターズ",
+  "youtube_url": "https://www.youtube.com/channel/UCNVEsYbiZjH5QLmGeSgTSzg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCNVEsYbiZjH5QLmGeSgTSzg",
+  "icon_url": "https://unavatar.io/youtube/UCNVEsYbiZjH5QLmGeSgTSzg"
+ },
+ {
+  "name": "夕刻ロベル",
+  "affiliation": "ホロライブ・ホロスターズ",
+  "youtube_url": "https://www.youtube.com/channel/UCANDOlYTJT7N5jlRC3zfzVA",
+  "twitch_url": "https://www.twitch.tv/yukokuroberu_holostars",
+  "status": "confirmed",
+  "twitch_login": "yukokuroberu_holostars",
+  "youtube_key": "UCANDOlYTJT7N5jlRC3zfzVA",
+  "icon_url": "https://unavatar.io/youtube/UCANDOlYTJT7N5jlRC3zfzVA"
+ },
+ {
+  "name": "夜十神封魔",
+  "affiliation": "ホロライブ・ホロスターズ",
+  "youtube_url": "https://www.youtube.com/channel/UCc88OV45ICgHbn3ZqLLb52w",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCc88OV45ICgHbn3ZqLLb52w",
+  "icon_url": "https://unavatar.io/youtube/UCc88OV45ICgHbn3ZqLLb52w"
+ },
+ {
+  "name": "Mainy",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": "https://www.youtube.com/channel/UCquWPl-R7owgJO6_zcL9fHA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCquWPl-R7owgJO6_zcL9fHA",
+  "icon_url": "https://unavatar.io/youtube/UCquWPl-R7owgJO6_zcL9fHA"
+ },
+ {
+  "name": "Mondo",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": "https://www.youtube.com/channel/UCqc7_so3xdZJnSlfDjphwpg",
+  "twitch_url": "https://www.twitch.tv/mondo2244",
+  "status": "confirmed",
+  "twitch_login": "mondo2244",
+  "youtube_key": "UCqc7_so3xdZJnSlfDjphwpg",
+  "icon_url": "https://unavatar.io/youtube/UCqc7_so3xdZJnSlfDjphwpg"
+ },
+ {
+  "name": "Selly",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": "https://www.youtube.com/channel/UCVVQ9pKbYulBUwfu5TmIvaQ",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCVVQ9pKbYulBUwfu5TmIvaQ",
+  "icon_url": "https://unavatar.io/youtube/UCVVQ9pKbYulBUwfu5TmIvaQ"
+ },
+ {
+  "name": "VanilLa",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/cr_vanilla",
+  "status": "confirmed",
+  "twitch_login": "cr_vanilla",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/08024b21-d96e-4a12-8aa9-b020e5cf35b5-profile_image-300x300.png"
+ },
+ {
+  "name": "ごっちゃん@マイキー",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": "https://www.youtube.com/@%E3%83%9E%E3%82%A4%E3%82%AD%E3%83%BC%E3%81%94%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93",
+  "twitch_url": "https://www.twitch.tv/gocchanmikey",
+  "status": "confirmed",
+  "twitch_login": "gocchanmikey",
+  "youtube_key": "@%E3%83%9E%E3%82%A4%E3%82%AD%E3%83%BC%E3%81%94%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93",
+  "icon_url": "https://unavatar.io/youtube/@%E3%83%9E%E3%82%A4%E3%82%AD%E3%83%BC%E3%81%94%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93"
+ },
+ {
+  "name": "とっぴー",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/crtopioxd",
+  "status": "confirmed",
+  "twitch_login": "crtopioxd",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e9e21dca-fed1-4063-90b0-a3d2651ccaac-profile_image-300x300.png"
+ },
+ {
+  "name": "ととみっくす",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": "https://www.youtube.com/channel/UC52ttjjmf79U4YCcsnpf09A",
+  "twitch_url": "https://www.twitch.tv/tototmix",
+  "status": "confirmed",
+  "twitch_login": "tototmix",
+  "youtube_key": "UC52ttjjmf79U4YCcsnpf09A",
+  "icon_url": "https://unavatar.io/youtube/UC52ttjjmf79U4YCcsnpf09A"
+ },
+ {
+  "name": "リグゼ",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": "https://www.youtube.com/@rigze0925",
+  "twitch_url": "https://www.twitch.tv/rigze0925",
+  "status": "confirmed",
+  "twitch_login": "rigze0925",
+  "youtube_key": "@rigze0925",
+  "icon_url": "https://unavatar.io/youtube/@rigze0925"
+ },
+ {
+  "name": "切嘛",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": "https://www.youtube.com/@KirumaCh",
+  "twitch_url": "https://www.twitch.tv/kiruma_ch",
+  "status": "confirmed",
+  "twitch_login": "kiruma_ch",
+  "youtube_key": "@KirumaCh",
+  "icon_url": "https://unavatar.io/youtube/@KirumaCh"
+ },
+ {
+  "name": "天月",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/cr_amatsuki",
+  "status": "confirmed",
+  "twitch_login": "cr_amatsuki",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9586e511-85fc-44d1-9ac4-432af47d189b-profile_image-300x300.png"
+ },
+ {
+  "name": "dtto.",
+  "affiliation": "REJECT",
+  "youtube_url": "https://www.youtube.com/@dttodot",
+  "twitch_url": "https://www.twitch.tv/dttodot",
+  "status": "confirmed",
+  "twitch_login": "dttodot",
+  "youtube_key": "@dttodot",
+  "icon_url": "https://unavatar.io/youtube/@dttodot"
+ },
+ {
+  "name": "とおこ",
+  "affiliation": "REJECT",
+  "youtube_url": "https://www.youtube.com/@urs-no.1005",
+  "twitch_url": "https://www.twitch.tv/urs_toko",
+  "status": "confirmed",
+  "twitch_login": "urs_toko",
+  "youtube_key": "@urs-no.1005",
+  "icon_url": "https://unavatar.io/youtube/@urs-no.1005"
+ },
+ {
+  "name": "ろぜっくぴん",
+  "affiliation": "REJECT",
+  "youtube_url": "https://www.youtube.com/@Rosec_pin",
+  "twitch_url": "https://www.twitch.tv/rosecpin9",
+  "status": "confirmed",
+  "twitch_login": "rosecpin9",
+  "youtube_key": "@Rosec_pin",
+  "icon_url": "https://unavatar.io/youtube/@Rosec_pin"
+ },
+ {
+  "name": "ズズ",
+  "affiliation": "REJECT",
+  "youtube_url": "https://www.youtube.com/channel/UCGHaxlZ9ixHeGt7eRtxWUBA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCGHaxlZ9ixHeGt7eRtxWUBA",
+  "icon_url": "https://unavatar.io/youtube/UCGHaxlZ9ixHeGt7eRtxWUBA"
+ },
+ {
+  "name": "巫神こん",
+  "affiliation": "REJECT",
+  "youtube_url": "https://youtube.com/channel/UC6QdZ2aWHZ4M1eJD3GGoVjQ",
+  "twitch_url": "https://www.twitch.tv/mikami_kon",
+  "status": "confirmed",
+  "twitch_login": "mikami_kon",
+  "youtube_key": "UC6QdZ2aWHZ4M1eJD3GGoVjQ",
+  "icon_url": "https://unavatar.io/youtube/UC6QdZ2aWHZ4M1eJD3GGoVjQ"
+ },
+ {
+  "name": "折咲もしゅ",
+  "affiliation": "REJECT",
+  "youtube_url": "https://www.youtube.com/channel/UCez5D_dtExDJzQOAzg1k1RQ",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCez5D_dtExDJzQOAzg1k1RQ",
+  "icon_url": "https://unavatar.io/youtube/UCez5D_dtExDJzQOAzg1k1RQ"
+ },
+ {
+  "name": "玉餅かずよ",
+  "affiliation": "REJECT",
+  "youtube_url": "https://www.youtube.com/@tamamochikazuyo",
+  "twitch_url": "https://twitch.tv/tamamochi_kazuyo",
+  "status": "confirmed",
+  "twitch_login": "tamamochi_kazuyo",
+  "youtube_key": "@tamamochikazuyo",
+  "icon_url": "https://unavatar.io/youtube/@tamamochikazuyo"
+ },
+ {
+  "name": "天鬼ぷるる",
+  "affiliation": "REJECT",
+  "youtube_url": "https://www.youtube.com/channel/UCtoR8l7GGoq-PY9sT8qkOYQ",
+  "twitch_url": "https://twitch.tv/amakipururu",
+  "status": "confirmed",
+  "twitch_login": "amakipururu",
+  "youtube_key": "UCtoR8l7GGoq-PY9sT8qkOYQ",
+  "icon_url": "https://unavatar.io/youtube/UCtoR8l7GGoq-PY9sT8qkOYQ"
+ },
+ {
+  "name": "SHAKA",
+  "affiliation": "RIDDLE・ZETA DIVISION",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/fps_shaka",
+  "status": "confirmed",
+  "twitch_login": "fps_shaka",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d8a3e3e9-f70a-4634-bd59-b4a1cab834de-profile_image-300x300.png"
+ },
+ {
+  "name": "あじゃ",
+  "affiliation": "RIDDLE・ZETA DIVISION",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/ajak0n",
+  "status": "confirmed",
+  "twitch_login": "ajak0n",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d708a025-2b7b-41b6-9e77-a3100ff73ca0-profile_image-300x300.png"
+ },
+ {
+  "name": "ありけん",
+  "affiliation": "RIDDLE・ZETA DIVISION",
+  "youtube_url": "https://www.youtube.com/@arikenDB",
+  "twitch_url": "https://www.twitch.tv/arikendebu",
+  "status": "confirmed",
+  "twitch_login": "arikendebu",
+  "youtube_key": "@arikenDB",
+  "icon_url": "https://unavatar.io/youtube/@arikenDB"
+ },
+ {
+  "name": "まるたけ",
+  "affiliation": "RIDDLE・ZETA DIVISION",
+  "youtube_url": "https://www.youtube.com/channel/UCXCiZJy_uJkrARg7nxkvyrQ",
+  "twitch_url": "https://www.twitch.tv/marutake_a",
+  "status": "confirmed",
+  "twitch_login": "marutake_a",
+  "youtube_key": "UCXCiZJy_uJkrARg7nxkvyrQ",
+  "icon_url": "https://unavatar.io/youtube/UCXCiZJy_uJkrARg7nxkvyrQ"
+ },
+ {
+  "name": "ボドカ",
+  "affiliation": "RIDDLE・ZETA DIVISION",
+  "youtube_url": "https://www.youtube.com/@vodkachaso",
+  "twitch_url": "https://www.twitch.tv/vodkavdk",
+  "status": "confirmed",
+  "twitch_login": "vodkavdk",
+  "youtube_key": "@vodkachaso",
+  "icon_url": "https://unavatar.io/youtube/@vodkachaso"
+ },
+ {
+  "name": "焼きパン",
+  "affiliation": "RIDDLE・ZETA DIVISION",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/varvalian",
+  "status": "confirmed",
+  "twitch_login": "varvalian",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c2db4ed2-5702-40bd-81d4-412c1844c265-profile_image-300x300.png"
+ },
+ {
+  "name": "鈴木ノリアキ",
+  "affiliation": "RIDDLE・ZETA DIVISION",
+  "youtube_url": "https://www.youtube.com/@NORIAKIISGOOD",
+  "twitch_url": "https://www.twitch.tv/suzukinoriaki",
+  "status": "confirmed",
+  "twitch_login": "suzukinoriaki",
+  "youtube_key": "@NORIAKIISGOOD",
+  "icon_url": "https://unavatar.io/youtube/@NORIAKIISGOOD"
+ },
+ {
+  "name": "ハセシン",
+  "affiliation": "RIDDLE・ZETA DIVISION",
+  "youtube_url": "https://www.youtube.com/channel/UCSF2vv7HFeQHrv1DinGLBLw",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCSF2vv7HFeQHrv1DinGLBLw",
+  "icon_url": "https://unavatar.io/youtube/UCSF2vv7HFeQHrv1DinGLBLw"
+ },
+ {
+  "name": "あっきぃ",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/@akkkkiy",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@akkkkiy",
+  "icon_url": "https://unavatar.io/youtube/@akkkkiy"
+ },
+ {
+  "name": "あっと",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/channel/UChq4YZC0_DzK1-s3ldaj1fw",
+  "twitch_url": "https://www.twitch.tv/attokun_",
+  "status": "confirmed",
+  "twitch_login": "attokun_",
+  "youtube_key": "UChq4YZC0_DzK1-s3ldaj1fw",
+  "icon_url": "https://unavatar.io/youtube/UChq4YZC0_DzK1-s3ldaj1fw"
+ },
+ {
+  "name": "ころん",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/channel/UCJtMfSSPKuW22GXfkaN7DOA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCJtMfSSPKuW22GXfkaN7DOA",
+  "icon_url": "https://unavatar.io/youtube/UCJtMfSSPKuW22GXfkaN7DOA"
+ },
+ {
+  "name": "そあら",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/@soara_nico",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@soara_nico",
+  "icon_url": "https://unavatar.io/youtube/@soara_nico"
+ },
+ {
+  "name": "ちぐさくん",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/channel/UC2j1I4dzlC5M7EkFiDmv88g",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC2j1I4dzlC5M7EkFiDmv88g",
+  "icon_url": "https://unavatar.io/youtube/UC2j1I4dzlC5M7EkFiDmv88g"
+ },
+ {
+  "name": "はりま",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/@harima_ha",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@harima_ha",
+  "icon_url": "https://unavatar.io/youtube/@harima_ha"
+ },
+ {
+  "name": "ばぁう",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/@Vau1113",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@Vau1113",
+  "icon_url": "https://unavatar.io/youtube/@Vau1113"
+ },
+ {
+  "name": "ぷりっつ",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/@Pretz111",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@Pretz111",
+  "icon_url": "https://unavatar.io/youtube/@Pretz111"
+ },
+ {
+  "name": "まぜ太",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/@MAZETA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@MAZETA",
+  "icon_url": "https://unavatar.io/youtube/@MAZETA"
+ },
+ {
+  "name": "まひろまる。",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/@mahiromaru_2525",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@mahiromaru_2525",
+  "icon_url": "https://unavatar.io/youtube/@mahiromaru_2525"
+ },
+ {
+  "name": "莉犬",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/channel/UCpcGAVuBSJEFs48MBxhf9eg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCpcGAVuBSJEFs48MBxhf9eg",
+  "icon_url": "https://unavatar.io/youtube/UCpcGAVuBSJEFs48MBxhf9eg"
+ },
+ {
+  "name": "おさでい",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/@osadeikinoko",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@osadeikinoko",
+  "icon_url": "https://unavatar.io/youtube/@osadeikinoko"
+ },
+ {
+  "name": "たちばな",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/channel/UCsT-WT6QgNhda-Q9DAkeYOA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCsT-WT6QgNhda-Q9DAkeYOA",
+  "icon_url": "https://unavatar.io/youtube/UCsT-WT6QgNhda-Q9DAkeYOA"
+ },
+ {
+  "name": "だいきり",
+  "affiliation": "STPR（すとぷり・AMPTAKなど）",
+  "youtube_url": "https://www.youtube.com/@daiquiri_ch",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@daiquiri_ch",
+  "icon_url": "https://unavatar.io/youtube/@daiquiri_ch"
+ },
+ {
+  "name": "ゆらぎゆら",
+  "affiliation": "ミリプロ",
+  "youtube_url": "https://www.youtube.com/channel/UCjKPgy9YPt16z8AFMi-TLeA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCjKPgy9YPt16z8AFMi-TLeA",
+  "icon_url": "https://unavatar.io/youtube/UCjKPgy9YPt16z8AFMi-TLeA"
+ },
+ {
+  "name": "夕霧レイ",
+  "affiliation": "ミリプロ",
+  "youtube_url": "https://www.youtube.com/channel/UCqfXdQpIDb6nuTU_ZXd1NnA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCqfXdQpIDb6nuTU_ZXd1NnA",
+  "icon_url": "https://unavatar.io/youtube/UCqfXdQpIDb6nuTU_ZXd1NnA"
+ },
+ {
+  "name": "甘狼このみ",
+  "affiliation": "ミリプロ",
+  "youtube_url": "https://www.youtube.com/channel/UCbntVBSebvO5zT3cQYIxbWQ",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCbntVBSebvO5zT3cQYIxbWQ",
+  "icon_url": "https://unavatar.io/youtube/UCbntVBSebvO5zT3cQYIxbWQ"
+ },
+ {
+  "name": "虹深°ぬふ",
+  "affiliation": "ミリプロ",
+  "youtube_url": "https://www.youtube.com/channel/UCj63OWl-HQ-I6ORzUWF1EDg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCj63OWl-HQ-I6ORzUWF1EDg",
+  "icon_url": "https://unavatar.io/youtube/UCj63OWl-HQ-I6ORzUWF1EDg"
+ },
+ {
+  "name": "鹿乃まほろ",
+  "affiliation": "ミリプロ",
+  "youtube_url": "https://www.youtube.com/@kanotic",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@kanotic",
+  "icon_url": "https://unavatar.io/youtube/@kanotic"
+ },
+ {
+  "name": "コンプサウルス",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UCkYQc5CYxYyyMrn0i-uQyXw",
+  "twitch_url": "https://www.twitch.tv/compsaurus_rex",
+  "status": "confirmed",
+  "twitch_login": "compsaurus_rex",
+  "youtube_key": "UCkYQc5CYxYyyMrn0i-uQyXw",
+  "icon_url": "https://unavatar.io/youtube/UCkYQc5CYxYyyMrn0i-uQyXw"
+ },
+ {
+  "name": "山黒音玄",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UCs-lYkwb-NYKE9_ssTRDK3Q",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCs-lYkwb-NYKE9_ssTRDK3Q",
+  "icon_url": "https://unavatar.io/youtube/UCs-lYkwb-NYKE9_ssTRDK3Q"
+ },
+ {
+  "name": "斎木こまり",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UCJtDr_tuvwv-lfN4Gejd5hQ",
+  "twitch_url": "https://twitch.tv/saikikomari",
+  "status": "confirmed",
+  "twitch_login": "saikikomari",
+  "youtube_key": "UCJtDr_tuvwv-lfN4Gejd5hQ",
+  "icon_url": "https://unavatar.io/youtube/UCJtDr_tuvwv-lfN4Gejd5hQ"
+ },
+ {
+  "name": "日ノ隈らん",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UCRvpMpzAXBRKJQuk-8-Sdvg",
+  "twitch_url": "https://twitch.tv/ran_hinokuma",
+  "status": "confirmed",
+  "twitch_login": "ran_hinokuma",
+  "youtube_key": "UCRvpMpzAXBRKJQuk-8-Sdvg",
+  "icon_url": "https://unavatar.io/youtube/UCRvpMpzAXBRKJQuk-8-Sdvg"
+ },
+ {
+  "name": "日向まる",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UChfW-zJZsd2_UXPkCy68W0Q",
+  "twitch_url": "https://www.twitch.tv/hinataa8_",
+  "status": "confirmed",
+  "twitch_login": "hinataa8_",
+  "youtube_key": "UChfW-zJZsd2_UXPkCy68W0Q",
+  "icon_url": "https://unavatar.io/youtube/UChfW-zJZsd2_UXPkCy68W0Q"
+ },
+ {
+  "name": "春雨麗女",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/@urame0711",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@urame0711",
+  "icon_url": "https://unavatar.io/youtube/@urame0711"
+ },
+ {
+  "name": "望月ほぐの",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UCJWTT5HZQbrkP1NUBwwVEbQ",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCJWTT5HZQbrkP1NUBwwVEbQ",
+  "icon_url": "https://unavatar.io/youtube/UCJWTT5HZQbrkP1NUBwwVEbQ"
+ },
+ {
+  "name": "梟雄しろや",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://youtube.com/channel/UCDwPMymmju4GZV7kZcL2vIQ",
+  "twitch_url": "https://www.twitch.tv/kyoyu_shiroya",
+  "status": "confirmed",
+  "twitch_login": "kyoyu_shiroya",
+  "youtube_key": "UCDwPMymmju4GZV7kZcL2vIQ",
+  "icon_url": "https://unavatar.io/youtube/UCDwPMymmju4GZV7kZcL2vIQ"
+ },
+ {
+  "name": "石狩あかり",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UC7wZb5INldbGweowOhBIs8Q",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC7wZb5INldbGweowOhBIs8Q",
+  "icon_url": "https://unavatar.io/youtube/UC7wZb5INldbGweowOhBIs8Q"
+ },
+ {
+  "name": "稲荷いろは",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UCWIPfdcux1WxuX5yZLPJDww",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCWIPfdcux1WxuX5yZLPJDww",
+  "icon_url": "https://unavatar.io/youtube/UCWIPfdcux1WxuX5yZLPJDww"
+ },
+ {
+  "name": "赤彩みあ",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UCeTb2MQrm8UBChlecw7pQOA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCeTb2MQrm8UBChlecw7pQOA",
+  "icon_url": "https://unavatar.io/youtube/UCeTb2MQrm8UBChlecw7pQOA"
+ },
+ {
+  "name": "飛良ひかり",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/@Hikari_Hira",
+  "twitch_url": "https://www.twitch.tv/hikari_hira",
+  "status": "confirmed",
+  "twitch_login": "hikari_hira",
+  "youtube_key": "@Hikari_Hira",
+  "icon_url": "https://unavatar.io/youtube/@Hikari_Hira"
+ },
+ {
+  "name": "メーメントヴァニタス",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UCE4W22kKQQVdrA2KTiyZ_cA",
+  "twitch_url": "https://www.twitch.tv/mementovanitas",
+  "status": "confirmed",
+  "twitch_login": "mementovanitas",
+  "youtube_key": "UCE4W22kKQQVdrA2KTiyZ_cA",
+  "icon_url": "https://unavatar.io/youtube/UCE4W22kKQQVdrA2KTiyZ_cA"
+ },
+ {
+  "name": "柚原いづみ",
+  "affiliation": "のりプロ・あおぎり高校・ななしいんくなど",
+  "youtube_url": "https://www.youtube.com/channel/UCW8WKciBixmaqaGqrlTITRQ",
+  "twitch_url": "https://www.twitch.tv/izumi_yunohara",
+  "status": "confirmed",
+  "twitch_login": "izumi_yunohara",
+  "youtube_key": "UCW8WKciBixmaqaGqrlTITRQ",
+  "icon_url": "https://unavatar.io/youtube/UCW8WKciBixmaqaGqrlTITRQ"
+ },
+ {
+  "name": "おおはらMEN",
+  "affiliation": "カラフルピーチ・日常組など",
+  "youtube_url": "https://www.youtube.com/channel/UCJk7u2v3Ib7M0e-k8TWPx5Q",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCJk7u2v3Ib7M0e-k8TWPx5Q",
+  "icon_url": "https://unavatar.io/youtube/UCJk7u2v3Ib7M0e-k8TWPx5Q"
+ },
+ {
+  "name": "どぬく",
+  "affiliation": "カラフルピーチ・日常組など",
+  "youtube_url": "https://www.youtube.com/channel/UC96WCBstZCHkY5Y-f0yXb_Q",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC96WCBstZCHkY5Y-f0yXb_Q",
+  "icon_url": "https://unavatar.io/youtube/UC96WCBstZCHkY5Y-f0yXb_Q"
+ },
+ {
+  "name": "ぺいんと",
+  "affiliation": "カラフルピーチ・日常組など",
+  "youtube_url": "https://www.youtube.com/channel/UC_qzqv92T-tY9wMnLndGYSQ",
+  "twitch_url": "https://www.twitch.tv/peintooon",
+  "status": "confirmed",
+  "twitch_login": "peintooon",
+  "youtube_key": "UC_qzqv92T-tY9wMnLndGYSQ",
+  "icon_url": "https://unavatar.io/youtube/UC_qzqv92T-tY9wMnLndGYSQ"
+ },
+ {
+  "name": "クロノア",
+  "affiliation": "カラフルピーチ・日常組など",
+  "youtube_url": "https://www.youtube.com/channel/UCi6qmndZWotsFhKthPqCfpQ",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCi6qmndZWotsFhKthPqCfpQ",
+  "icon_url": "https://unavatar.io/youtube/UCi6qmndZWotsFhKthPqCfpQ"
+ },
+ {
+  "name": "トラゾー",
+  "affiliation": "カラフルピーチ・日常組など",
+  "youtube_url": "https://www.youtube.com/channel/UC3aT6KnZ_LuewG3WRZn9O-A",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC3aT6KnZ_LuewG3WRZn9O-A",
+  "icon_url": "https://unavatar.io/youtube/UC3aT6KnZ_LuewG3WRZn9O-A"
+ },
+ {
+  "name": "トントン",
+  "affiliation": "カラフルピーチ・日常組など",
+  "youtube_url": "https://www.youtube.com/@MZYB_TONTON",
+  "twitch_url": "https://www.twitch.tv/tonton_mzyb",
+  "status": "confirmed",
+  "twitch_login": "tonton_mzyb",
+  "youtube_key": "@MZYB_TONTON",
+  "icon_url": "https://unavatar.io/youtube/@MZYB_TONTON"
+ },
+ {
+  "name": "Alelu",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/c/aleluCH",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@aleluCH",
+  "icon_url": "https://unavatar.io/youtube/@aleluCH"
+ },
+ {
+  "name": "BobSappAim",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCrAq8h6Q3xGxzUC-84YD9PQ",
+  "twitch_url": "https://twitch.tv/bobsappaim0304",
+  "status": "confirmed",
+  "twitch_login": "bobsappaim0304",
+  "youtube_key": "UCrAq8h6Q3xGxzUC-84YD9PQ",
+  "icon_url": "https://unavatar.io/youtube/UCrAq8h6Q3xGxzUC-84YD9PQ"
+ },
+ {
+  "name": "Civ:A",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCiUN3mkcZX4gSf74fhwEj5g",
+  "twitch_url": "https://www.twitch.tv/tw_civa",
+  "status": "confirmed",
+  "twitch_login": "tw_civa",
+  "youtube_key": "UCiUN3mkcZX4gSf74fhwEj5g",
+  "icon_url": "https://unavatar.io/youtube/UCiUN3mkcZX4gSf74fhwEj5g"
+ },
+ {
+  "name": "Kamito",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCgYCMluaLpERsyNXlPOvBtA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCgYCMluaLpERsyNXlPOvBtA",
+  "icon_url": "https://unavatar.io/youtube/UCgYCMluaLpERsyNXlPOvBtA"
+ },
+ {
+  "name": "Middleee",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/middleeetv",
+  "status": "confirmed",
+  "twitch_login": "middleeetv",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e3d41733-c642-4226-a5d1-2d2dfa75a72f-profile_image-300x300.png"
+ },
+ {
+  "name": "Pepper",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@Pepper_ow",
+  "twitch_url": "https://www.twitch.tv/ow_pepper",
+  "status": "confirmed",
+  "twitch_login": "ow_pepper",
+  "youtube_key": "@Pepper_ow",
+  "icon_url": "https://unavatar.io/youtube/@Pepper_ow"
+ },
+ {
+  "name": "Sasatikk",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/sasatikk",
+  "status": "confirmed",
+  "twitch_login": "sasatikk",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/46df8e2c-2304-440c-994a-1f131f29c469-profile_image-300x300.png"
+ },
+ {
+  "name": "U者",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/usya",
+  "status": "confirmed",
+  "twitch_login": "usya",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1635b43-df04-41c4-af87-18dac1be1f38-profile_image-300x300.png"
+ },
+ {
+  "name": "Yuhi",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@yuhiadc9048",
+  "twitch_url": "https://www.twitch.tv/yuhilolz",
+  "status": "confirmed",
+  "twitch_login": "yuhilolz",
+  "youtube_key": "@yuhiadc9048",
+  "icon_url": "https://unavatar.io/youtube/@yuhiadc9048"
+ },
+ {
+  "name": "marunnn",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@marunnn",
+  "twitch_url": "https://www.twitch.tv/marunnn_",
+  "status": "confirmed",
+  "twitch_login": "marunnn_",
+  "youtube_key": "@marunnn",
+  "icon_url": "https://unavatar.io/youtube/@marunnn"
+ },
+ {
+  "name": "ralph",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://youtube.com/channel/UCp98HEMdmqoLjJTqR8qqSuQ",
+  "twitch_url": "https://www.twitch.tv/ralph_mp3",
+  "status": "confirmed",
+  "twitch_login": "ralph_mp3",
+  "youtube_key": "UCp98HEMdmqoLjJTqR8qqSuQ",
+  "icon_url": "https://unavatar.io/youtube/UCp98HEMdmqoLjJTqR8qqSuQ"
+ },
+ {
+  "name": "rpr",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://youtube.com/@rprxx",
+  "twitch_url": "https://www.twitch.tv/rprx",
+  "status": "confirmed",
+  "twitch_login": "rprx",
+  "youtube_key": "@rprxx",
+  "icon_url": "https://unavatar.io/youtube/@rprxx"
+ },
+ {
+  "name": "あかめいん",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCENixCNx4v78m-0e1WseRrg",
+  "twitch_url": "https://twitch.tv/akameingame",
+  "status": "confirmed",
+  "twitch_login": "akameingame",
+  "youtube_key": "UCENixCNx4v78m-0e1WseRrg",
+  "icon_url": "https://unavatar.io/youtube/UCENixCNx4v78m-0e1WseRrg"
+ },
+ {
+  "name": "あきピヨ",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCMiu1L_ndnVSan-VwyEpvXg",
+  "twitch_url": "https://twitch.tv/chickenpiyo",
+  "status": "confirmed",
+  "twitch_login": "chickenpiyo",
+  "youtube_key": "UCMiu1L_ndnVSan-VwyEpvXg",
+  "icon_url": "https://unavatar.io/youtube/UCMiu1L_ndnVSan-VwyEpvXg"
+ },
+ {
+  "name": "えでん",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCwE9aEtbOxKafl8FXolgd8g",
+  "twitch_url": "https://twitch.tv/x_eden07",
+  "status": "confirmed",
+  "twitch_login": "x_eden07",
+  "youtube_key": "UCwE9aEtbOxKafl8FXolgd8g",
+  "icon_url": "https://unavatar.io/youtube/UCwE9aEtbOxKafl8FXolgd8g"
+ },
+ {
+  "name": "おなつのにびたし",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCasKmptouCrwWLl8SlQU2tQ",
+  "twitch_url": "https://www.twitch.tv/o72nonibitashi",
+  "status": "confirmed",
+  "twitch_login": "o72nonibitashi",
+  "youtube_key": "UCasKmptouCrwWLl8SlQU2tQ",
+  "icon_url": "https://unavatar.io/youtube/UCasKmptouCrwWLl8SlQU2tQ"
+ },
+ {
+  "name": "かんせる",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@-kanseru",
+  "twitch_url": "https://www.twitch.tv/kanseru_tyan",
+  "status": "confirmed",
+  "twitch_login": "kanseru_tyan",
+  "youtube_key": "@-kanseru",
+  "icon_url": "https://unavatar.io/youtube/@-kanseru"
+ },
+ {
+  "name": "けっつん",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@kettunkettun",
+  "twitch_url": "https://www.twitch.tv/kettuncyukyuhei",
+  "status": "confirmed",
+  "twitch_login": "kettuncyukyuhei",
+  "youtube_key": "@kettunkettun",
+  "icon_url": "https://unavatar.io/youtube/@kettunkettun"
+ },
+ {
+  "name": "けんき",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/kenki521",
+  "status": "confirmed",
+  "twitch_login": "kenki521",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/448afe18-e7d3-484e-a18f-d8f047942d83-profile_image-300x300.png"
+ },
+ {
+  "name": "しろまんた",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/shiro_manta",
+  "status": "confirmed",
+  "twitch_login": "shiro_manta",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7bb09c48-eda4-4835-9c1f-4e8758a74dd2-profile_image-300x300.png"
+ },
+ {
+  "name": "たかやスペシャル",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/takayaspecial",
+  "status": "confirmed",
+  "twitch_login": "takayaspecial",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b1c0065-fd51-4752-b748-c8c175e779ba-profile_image-300x300.png"
+ },
+ {
+  "name": "ちーの",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/cinotmagopono",
+  "status": "confirmed",
+  "twitch_login": "cinotmagopono",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/57af9fc7-e23c-4c19-9ca1-a39524d115d9-profile_image-300x300.png"
+ },
+ {
+  "name": "ねっぴー",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCnVw67dYJSFHgTZizGCBFgg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCnVw67dYJSFHgTZizGCBFgg",
+  "icon_url": "https://unavatar.io/youtube/UCnVw67dYJSFHgTZizGCBFgg"
+ },
+ {
+  "name": "ふぁんきぃ",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UClhkaSagypQdw7lxP7alQVA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UClhkaSagypQdw7lxP7alQVA",
+  "icon_url": "https://unavatar.io/youtube/UClhkaSagypQdw7lxP7alQVA"
+ },
+ {
+  "name": "まいたけ",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@-maitake-2134",
+  "twitch_url": "https://www.twitch.tv/kinotake00",
+  "status": "confirmed",
+  "twitch_login": "kinotake00",
+  "youtube_key": "@-maitake-2134",
+  "icon_url": "https://unavatar.io/youtube/@-maitake-2134"
+ },
+ {
+  "name": "ゆふな",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/yufuna",
+  "status": "confirmed",
+  "twitch_login": "yufuna",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/be8be9a0-07c9-4421-8e6b-e6ed2bb6ff4a-profile_image-300x300.png"
+ },
+ {
+  "name": "わきを",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@wakiwo_",
+  "twitch_url": "https://www.twitch.tv/wakiwaki612",
+  "status": "confirmed",
+  "twitch_login": "wakiwaki612",
+  "youtube_key": "@wakiwo_",
+  "icon_url": "https://unavatar.io/youtube/@wakiwo_"
+ },
+ {
+  "name": "アバン・ギャルド",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCHmYOJpLlJIBQykOFSiJkwg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCHmYOJpLlJIBQykOFSiJkwg",
+  "icon_url": "https://unavatar.io/youtube/UCHmYOJpLlJIBQykOFSiJkwg"
+ },
+ {
+  "name": "アベレージ",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@%E3%82%A2%E3%83%99%E3%83%AC%E3%83%BC%E3%82%B8_v",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@%E3%82%A2%E3%83%99%E3%83%AC%E3%83%BC%E3%82%B8_v",
+  "icon_url": "https://unavatar.io/youtube/@%E3%82%A2%E3%83%99%E3%83%AC%E3%83%BC%E3%82%B8_v"
+ },
+ {
+  "name": "アマル",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCNLYbmPRdPAOrdINcrjzzGw",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCNLYbmPRdPAOrdINcrjzzGw",
+  "icon_url": "https://unavatar.io/youtube/UCNLYbmPRdPAOrdINcrjzzGw"
+ },
+ {
+  "name": "ギルくん",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/guilty1223",
+  "status": "confirmed",
+  "twitch_login": "guilty1223",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d947de15-05f4-400f-a1fa-51770a02c9cd-profile_image-300x300.png"
+ },
+ {
+  "name": "デューク",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/dexyuku",
+  "status": "confirmed",
+  "twitch_login": "dexyuku",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/052e548b-11a6-4132-a91d-d1c9dadd9bf9-profile_image-300x300.png"
+ },
+ {
+  "name": "リモーネ先生",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCwoOrWNuDq3s98cWw-xz3Dg",
+  "twitch_url": "https://www.twitch.tv/limone_teacher",
+  "status": "confirmed",
+  "twitch_login": "limone_teacher",
+  "youtube_key": "UCwoOrWNuDq3s98cWw-xz3Dg",
+  "icon_url": "https://unavatar.io/youtube/UCwoOrWNuDq3s98cWw-xz3Dg"
+ },
+ {
+  "name": "天開司",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@tenkaitsukasa",
+  "twitch_url": "https://twitch.tv/tenkaitsukasa",
+  "status": "confirmed",
+  "twitch_login": "tenkaitsukasa",
+  "youtube_key": "@tenkaitsukasa",
+  "icon_url": "https://unavatar.io/youtube/@tenkaitsukasa"
+ },
+ {
+  "name": "宙星ぱる",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@SoraphoshiCH",
+  "twitch_url": "https://www.twitch.tv/soraposhich",
+  "status": "confirmed",
+  "twitch_login": "soraposhich",
+  "youtube_key": "@SoraphoshiCH",
+  "icon_url": "https://unavatar.io/youtube/@SoraphoshiCH"
+ },
+ {
+  "name": "寧々丸",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@nenemaru220",
+  "twitch_url": "https://www.twitch.tv/nenemaru220",
+  "status": "confirmed",
+  "twitch_login": "nenemaru220",
+  "youtube_key": "@nenemaru220",
+  "icon_url": "https://unavatar.io/youtube/@nenemaru220"
+ },
+ {
+  "name": "月島ごう",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UC9xwI3wjGVEkE6f_VD5_Xqg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC9xwI3wjGVEkE6f_VD5_Xqg",
+  "icon_url": "https://unavatar.io/youtube/UC9xwI3wjGVEkE6f_VD5_Xqg"
+ },
+ {
+  "name": "歌衣メイカ",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UC7-N7MvN5muVIHqyQx9LFbA",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC7-N7MvN5muVIHqyQx9LFbA",
+  "icon_url": "https://unavatar.io/youtube/UC7-N7MvN5muVIHqyQx9LFbA"
+ },
+ {
+  "name": "蛇足",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/dasoku_aniki",
+  "status": "confirmed",
+  "twitch_login": "dasoku_aniki",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fc850309-ec56-4c2f-831f-72dab249ec50-profile_image-300x300.png"
+ },
+ {
+  "name": "赤髪のとも",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCEIMvzf3R9d3_2A3IAajvHg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCEIMvzf3R9d3_2A3IAajvHg",
+  "icon_url": "https://unavatar.io/youtube/UCEIMvzf3R9d3_2A3IAajvHg"
+ },
+ {
+  "name": "金豚きょー",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@KinbutaKyo",
+  "twitch_url": "https://www.twitch.tv/gpbadkyo",
+  "status": "confirmed",
+  "twitch_login": "gpbadkyo",
+  "youtube_key": "@KinbutaKyo",
+  "icon_url": "https://unavatar.io/youtube/@KinbutaKyo"
+ },
+ {
+  "name": "関優太",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@StylishNoob4",
+  "twitch_url": "https://www.twitch.tv/stylishnoob4",
+  "status": "confirmed",
+  "twitch_login": "stylishnoob4",
+  "youtube_key": "@StylishNoob4",
+  "icon_url": "https://unavatar.io/youtube/@StylishNoob4"
+ },
+ {
+  "name": "AlphaAzur",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@AlphaAzur",
+  "twitch_url": "https://twitch.tv/alphaazur",
+  "status": "confirmed",
+  "twitch_login": "alphaazur",
+  "youtube_key": "@AlphaAzur",
+  "icon_url": "https://unavatar.io/youtube/@AlphaAzur"
+ },
+ {
+  "name": "Day1",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/day1lol",
+  "status": "confirmed",
+  "twitch_login": "day1lol",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665cb0ac-a9a8-4333-94cc-59df9e201c58-profile_image-300x300.png"
+ },
+ {
+  "name": "Eugeo",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UCmZKJG2_Q72_PrvvgJF-sSA",
+  "twitch_url": "https://twitch.tv/eugeoja",
+  "status": "confirmed",
+  "twitch_login": "eugeoja",
+  "youtube_key": "UCmZKJG2_Q72_PrvvgJF-sSA",
+  "icon_url": "https://unavatar.io/youtube/UCmZKJG2_Q72_PrvvgJF-sSA"
+ },
+ {
+  "name": "二十日ネル",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/channel/UChS8E6_q2Ew6QV2M3yEa8xw",
+  "twitch_url": "https://www.twitch.tv/hatsukaneru",
+  "status": "confirmed",
+  "twitch_login": "hatsukaneru",
+  "youtube_key": "UChS8E6_q2Ew6QV2M3yEa8xw",
+  "icon_url": "https://unavatar.io/youtube/UChS8E6_q2Ew6QV2M3yEa8xw"
+ },
+ {
+  "name": "黒炭酸",
+  "affiliation": "個人勢・そのほかのストリーマー",
+  "youtube_url": "https://www.youtube.com/@kurotansan",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@kurotansan",
+  "icon_url": "https://unavatar.io/youtube/@kurotansan"
+ },
+ {
+  "name": "Axel Syrios",
+  "affiliation": "HOLOSTARS English -TEMPUS-",
+  "youtube_url": "https://www.youtube.com/channel/UC2hx0xVkMoHGWijwr_lA01w",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UC2hx0xVkMoHGWijwr_lA01w",
+  "icon_url": "https://unavatar.io/youtube/UC2hx0xVkMoHGWijwr_lA01w"
+ },
+ {
+  "name": "NIRU",
+  "affiliation": "個人勢・そのほか",
+  "youtube_url": "https://www.youtube.com/@nirunno",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "@nirunno",
+  "icon_url": "https://unavatar.io/youtube/@nirunno"
+ },
+ {
+  "name": "Rainbrain",
+  "affiliation": "個人勢・そのほか",
+  "youtube_url": "https://www.youtube.com/c/Rainbrain",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "@Rainbrain",
+  "icon_url": "https://unavatar.io/youtube/@Rainbrain"
+ },
+ {
+  "name": "Recap",
+  "affiliation": "個人勢・そのほか",
+  "youtube_url": "https://www.youtube.com/@%E3%82%8A%E3%81%8D%E3%82%83%E3%81%A3%E3%81%B7",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "@%E3%82%8A%E3%81%8D%E3%82%83%E3%81%A3%E3%81%B7",
+  "icon_url": "https://unavatar.io/youtube/@%E3%82%8A%E3%81%8D%E3%82%83%E3%81%A3%E3%81%B7"
+ },
+ {
+  "name": "hetel",
+  "affiliation": "個人勢・そのほか",
+  "youtube_url": "https://www.youtube.com/@hetelch",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "@hetelch",
+  "icon_url": "https://unavatar.io/youtube/@hetelch"
+ },
+ {
+  "name": "うるか",
+  "affiliation": "Crazy Raccoon",
+  "youtube_url": "https://www.youtube.com/channel/UChrTMfNcD1eN2ENGWBD7lUQ",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UChrTMfNcD1eN2ENGWBD7lUQ",
+  "icon_url": "https://unavatar.io/youtube/UChrTMfNcD1eN2ENGWBD7lUQ"
+ },
+ {
+  "name": "えと",
+  "affiliation": "カラフルピーチ",
+  "youtube_url": "https://www.youtube.com/channel/UCnkcSSZaJR65oidklgCbr_Q",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCnkcSSZaJR65oidklgCbr_Q",
+  "icon_url": "https://unavatar.io/youtube/UCnkcSSZaJR65oidklgCbr_Q"
+ },
+ {
+  "name": "のあ",
+  "affiliation": "カラフルピーチ",
+  "youtube_url": "https://www.youtube.com/channel/UCadU7CHDiaTD-YJTsFx-MvQ",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCadU7CHDiaTD-YJTsFx-MvQ",
+  "icon_url": "https://unavatar.io/youtube/UCadU7CHDiaTD-YJTsFx-MvQ"
+ },
+ {
+  "name": "イブラヒム",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCmZ1Rbthn-6Jm_qOGjYsh5A",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCmZ1Rbthn-6Jm_qOGjYsh5A",
+  "icon_url": "https://unavatar.io/youtube/UCmZ1Rbthn-6Jm_qOGjYsh5A"
+ },
+ {
+  "name": "ミラン・ケストレル",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCFtyinR2ZdvKK_Xgy07qXUg",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCFtyinR2ZdvKK_Xgy07qXUg",
+  "icon_url": "https://unavatar.io/youtube/UCFtyinR2ZdvKK_Xgy07qXUg"
+ },
+ {
+  "name": "レグルシュ・ライオンハート",
+  "affiliation": "のりプロ",
+  "youtube_url": "https://www.youtube.com/channel/UCuycJ_IsA5ESbTYhe05ozqQ",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCuycJ_IsA5ESbTYhe05ozqQ",
+  "icon_url": "https://unavatar.io/youtube/UCuycJ_IsA5ESbTYhe05ozqQ"
+ },
+ {
+  "name": "中村悠一",
+  "affiliation": "インテンション",
+  "youtube_url": "https://www.youtube.com/channel/UCReBAqqC-hc9d70gOftfitg",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCReBAqqC-hc9d70gOftfitg",
+  "icon_url": "https://unavatar.io/youtube/UCReBAqqC-hc9d70gOftfitg"
+ },
+ {
+  "name": "光葉エニ",
+  "affiliation": "ネオポルテ",
+  "youtube_url": "https://www.youtube.com/channel/UCdVYY2166hyjUAMHwp2almg",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCdVYY2166hyjUAMHwp2almg",
+  "icon_url": "https://unavatar.io/youtube/UCdVYY2166hyjUAMHwp2almg"
+ },
+ {
+  "name": "奏手イヅル",
+  "affiliation": "ホロスターズ",
+  "youtube_url": "https://www.youtube.com/channel/UCZgOv3YDEs-ZnZWDYVwJdmA",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCZgOv3YDEs-ZnZWDYVwJdmA",
+  "icon_url": "https://unavatar.io/youtube/UCZgOv3YDEs-ZnZWDYVwJdmA"
+ },
+ {
+  "name": "如月れん",
+  "affiliation": "ぶいすぽっ！",
+  "youtube_url": "https://www.youtube.com/channel/UCGWa1dMU_sDCaRQjdabsVgg",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCGWa1dMU_sDCaRQjdabsVgg",
+  "icon_url": "https://unavatar.io/youtube/UCGWa1dMU_sDCaRQjdabsVgg"
+ },
+ {
+  "name": "家入ポポ",
+  "affiliation": "ななしいんく",
+  "youtube_url": "https://www.youtube.com/channel/UC_hjHmi-ODGhHlSzD16p5Pw",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UC_hjHmi-ODGhHlSzD16p5Pw",
+  "icon_url": "https://unavatar.io/youtube/UC_hjHmi-ODGhHlSzD16p5Pw"
+ },
+ {
+  "name": "平岩康佑",
+  "affiliation": "ODYSSEY",
+  "youtube_url": "https://www.youtube.com/channel/UCWRv0opKmUbsNmcjwRtfC0w",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCWRv0opKmUbsNmcjwRtfC0w",
+  "icon_url": "https://unavatar.io/youtube/UCWRv0opKmUbsNmcjwRtfC0w"
+ },
+ {
+  "name": "甘音あむ",
+  "affiliation": "ネオポルテ",
+  "youtube_url": "https://www.youtube.com/channel/UC6FprWVXuULaY9mZOcqTe4A",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UC6FprWVXuULaY9mZOcqTe4A",
+  "icon_url": "https://unavatar.io/youtube/UC6FprWVXuULaY9mZOcqTe4A"
+ },
+ {
+  "name": "秋雪こはく",
+  "affiliation": "REJECT",
+  "youtube_url": "https://www.youtube.com/channel/UCQLyq7TDKHlmp2Ufd5Z2qMw",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCQLyq7TDKHlmp2Ufd5Z2qMw",
+  "icon_url": "https://unavatar.io/youtube/UCQLyq7TDKHlmp2Ufd5Z2qMw"
+ },
+ {
+  "name": "絲依とい",
+  "affiliation": "ネオポルテ",
+  "youtube_url": "https://www.youtube.com/channel/UCZrYHIPsKhYAXqOls2kQQNQ",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCZrYHIPsKhYAXqOls2kQQNQ",
+  "icon_url": "https://unavatar.io/youtube/UCZrYHIPsKhYAXqOls2kQQNQ"
+ },
+ {
+  "name": "綾見ユラ",
+  "affiliation": "YUMENOS",
+  "youtube_url": "https://www.youtube.com/channel/UCB-aip0wsqKQPcrLW1BBJaw",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCB-aip0wsqKQPcrLW1BBJaw",
+  "icon_url": "https://unavatar.io/youtube/UCB-aip0wsqKQPcrLW1BBJaw"
+ },
+ {
+  "name": "羽継烏有",
+  "affiliation": "ホロスターズ",
+  "youtube_url": "https://www.youtube.com/channel/UCgRqGV1gBf2Esxh0Tz1vxzw",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCgRqGV1gBf2Esxh0Tz1vxzw",
+  "icon_url": "https://unavatar.io/youtube/UCgRqGV1gBf2Esxh0Tz1vxzw"
+ },
+ {
+  "name": "葛葉",
+  "affiliation": "にじさんじ",
+  "youtube_url": "https://www.youtube.com/channel/UCSFCh5NL4qXrAy9u-u2lX3g",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "UCSFCh5NL4qXrAy9u-u2lX3g",
+  "icon_url": "https://unavatar.io/youtube/UCSFCh5NL4qXrAy9u-u2lX3g"
+ },
+ {
+  "name": "那和ツムグ",
+  "affiliation": "YUMENOS",
+  "youtube_url": "https://www.youtube.com/@tsumugu_nawa",
+  "twitch_url": null,
+  "status": "expected",
+  "twitch_login": null,
+  "youtube_key": "@tsumugu_nawa",
+  "icon_url": "https://unavatar.io/youtube/@tsumugu_nawa"
+ },
+ {
+  "name": "鬱先生",
+  "affiliation": "まじめにヤバシティ",
+  "youtube_url": null,
+  "twitch_url": "https://www.twitch.tv/utu_twich",
+  "status": "expected",
+  "twitch_login": "utu_twich",
+  "youtube_key": null,
+  "icon_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e2e1fe12-c654-4d4f-8ae3-18be0fada19d-profile_image-300x300.png"
+ },
+ {
+  "name": "ツキシマごう",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/channel/UC9xwI3wjGVEkE6f_VD5_Xqg",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UC9xwI3wjGVEkE6f_VD5_Xqg",
+  "icon_url": "https://unavatar.io/youtube/UC9xwI3wjGVEkE6f_VD5_Xqg"
+ },
+ {
+  "name": "如月れん",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/@ren_kisaragi__",
+  "twitch_url": "https://www.twitch.tv/ren_kisaragi__",
+  "status": "confirmed",
+  "twitch_login": "ren_kisaragi__",
+  "youtube_key": "@ren_kisaragi__",
+  "icon_url": "https://unavatar.io/youtube/@ren_kisaragi__"
+ },
+ {
+  "name": "釈迦",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/@SHAKAch",
+  "twitch_url": "https://www.twitch.tv/fps_shaka",
+  "status": "confirmed",
+  "twitch_login": "fps_shaka",
+  "youtube_key": "@SHAKAch",
+  "icon_url": "https://unavatar.io/youtube/@SHAKAch"
+ },
+ {
+  "name": "うるか",
+  "affiliation": null,
+  "youtube_url": "https://youtube.com/@CR_uruca",
+  "twitch_url": "https://twitch.tv/ow_uruca",
+  "status": "confirmed",
+  "twitch_login": "ow_uruca",
+  "youtube_key": "@CR_uruca",
+  "icon_url": "https://unavatar.io/youtube/@CR_uruca"
+ },
+ {
+  "name": "那和ツムグ",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/@tsumugu_nawa",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@tsumugu_nawa",
+  "icon_url": "https://unavatar.io/youtube/@tsumugu_nawa"
+ },
+ {
+  "name": "レグルシュ・ライオンハート",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/@%E3%83%AC%E3%82%B0%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%88Ch",
+  "twitch_url": "https://www.twitch.tv/reglushlionheart",
+  "status": "confirmed",
+  "twitch_login": "reglushlionheart",
+  "youtube_key": "@%E3%83%AC%E3%82%B0%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%88Ch",
+  "icon_url": "https://unavatar.io/youtube/@%E3%83%AC%E3%82%B0%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%88Ch"
+ },
+ {
+  "name": "平岩康佑",
+  "affiliation": null,
+  "youtube_url": "https://youtube.com/channel/UCWRv0opKmUbsNmcjwRtfC0w",
+  "twitch_url": "https://www.twitch.tv/khiraiwa777",
+  "status": "confirmed",
+  "twitch_login": "khiraiwa777",
+  "youtube_key": "UCWRv0opKmUbsNmcjwRtfC0w",
+  "icon_url": "https://unavatar.io/youtube/UCWRv0opKmUbsNmcjwRtfC0w"
+ },
+ {
+  "name": "Rainbrain",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/@Rainbrain",
+  "twitch_url": "https://www.twitch.tv/rainbrain",
+  "status": "confirmed",
+  "twitch_login": "rainbrain",
+  "youtube_key": "@Rainbrain",
+  "icon_url": "https://unavatar.io/youtube/@Rainbrain"
+ },
+ {
+  "name": "赤見かるび",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/@AkamiKarubi",
+  "twitch_url": "https://www.twitch.tv/akamikarubi",
+  "status": "confirmed",
+  "twitch_login": "akamikarubi",
+  "youtube_key": "@AkamiKarubi",
+  "icon_url": "https://unavatar.io/youtube/@AkamiKarubi"
+ },
+ {
+  "name": "狂蘭メロコ",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/channel/UChKXd7oqD18qiIYBoRIHTlw",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UChKXd7oqD18qiIYBoRIHTlw",
+  "icon_url": "https://unavatar.io/youtube/UChKXd7oqD18qiIYBoRIHTlw"
+ },
+ {
+  "name": "イブラヒム",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/channel/UCmZ1Rbthn-6Jm_qOGjYsh5A",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "UCmZ1Rbthn-6Jm_qOGjYsh5A",
+  "icon_url": "https://unavatar.io/youtube/UCmZ1Rbthn-6Jm_qOGjYsh5A"
+ },
+ {
+  "name": "葛葉",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/@Kuzuha",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@Kuzuha",
+  "icon_url": "https://unavatar.io/youtube/@Kuzuha"
+ },
+ {
+  "name": "nqrse",
+  "affiliation": null,
+  "youtube_url": "https://www.youtube.com/@nq2",
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": "@nq2",
+  "icon_url": "https://unavatar.io/youtube/@nq2"
+ },
+ {
+  "name": "VaVa",
+  "affiliation": null,
+  "youtube_url": "https://youtube.com/channel/UCvE_hDrPiQq_V0lugSHw8Cw",
+  "twitch_url": "https://www.twitch.tv/vava_cds",
+  "status": "confirmed",
+  "twitch_login": "vava_cds",
+  "youtube_key": "UCvE_hDrPiQq_V0lugSHw8Cw",
+  "icon_url": "https://unavatar.io/youtube/UCvE_hDrPiQq_V0lugSHw8Cw"
+ }
+]
