@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T02:06:28+09:00",
+ "updated_at": "2026-12-14T02:11:11+09:00",
  "live": {
   "Meloco Kyoran": {
    "youtube": "https://www.youtube.com/watch?v=3WeMdtdKewE"
@@ -80,9 +80,6 @@
   "日裏クロ": {
    "youtube": "https://www.youtube.com/watch?v=6d6hf9Ixs8U"
   },
-  "柊ツルギ": {
-   "twitch": true
-  },
   "渋谷ハル": {
    "youtube": "https://www.youtube.com/watch?v=EXVi83TdxaU"
   },
@@ -130,12 +127,6 @@
   },
   "リグゼ": {
    "youtube": "https://www.youtube.com/watch?v=0lKiJra66sQ",
-   "twitch": true
-  },
-  "切嘛": {
-   "twitch": true
-  },
-  "天月": {
    "twitch": true
   },
   "dtto.": {
@@ -325,9 +316,6 @@
   "rpr": {
    "twitch": true
   },
-  "あかめいん": {
-   "youtube": "https://www.youtube.com/watch?v=t_e63jHgo74"
-  },
   "あきピヨ": {
    "youtube": "https://www.youtube.com/watch?v=9JBdvFLeC0s",
    "twitch": true
@@ -400,11 +388,15 @@
   "赤髪のとも": {
    "youtube": "https://www.youtube.com/watch?v=jFjeYqoe3rc"
   },
+  "金豚きょー": {
+   "twitch": true
+  },
   "関優太": {
    "twitch": true
   },
   "AlphaAzur": {
-   "youtube": "https://www.youtube.com/watch?v=C08JXjh7qR0"
+   "youtube": "https://www.youtube.com/watch?v=C08JXjh7qR0",
+   "twitch": true
   },
   "二十日ネル": {
    "twitch": true
