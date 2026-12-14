@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T21:04:40+09:00",
+ "updated_at": "2026-12-14T22:56:38+09:00",
  "live": {
   "千燈ゆうひ": {
    "twitch": true
@@ -94,6 +94,9 @@
   "rpr": {
    "twitch": true
   },
+  "あきピヨ": {
+   "twitch": true
+  },
   "かんせる": {
    "twitch": true
   },
@@ -185,6 +188,9 @@
    "twitch": true
   },
   "やしろあい": {
+   "twitch": true
+  },
+  "れいか＠恭チャンネル": {
    "twitch": true
   }
  }
