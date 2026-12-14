@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T13:10:03+09:00",
+ "updated_at": "2026-12-14T14:57:32+09:00",
  "live": {
   "鈴木ノリアキ": {
    "twitch": true
@@ -8,6 +8,12 @@
    "twitch": true
   },
   "蛇足": {
+   "twitch": true
+  },
+  "関優太": {
+   "twitch": true
+  },
+  "Day1": {
    "twitch": true
   }
  }
