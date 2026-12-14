@@ -2368,5 +2368,165 @@
   "twitch_login": null,
   "youtube_key": null,
   "icon_url": null
+ },
+ {
+  "name": "にじさんじ22",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "ネオポルテ11",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "ホロライブ・ホロスターズ7",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "Crazy Raccoon16",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "ゆにれいど！7",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "無原唱レコード4",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "YUMENOS3",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "個人勢・そのほか49",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "警察35",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "救急隊16",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "メカニック10",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "飲食店14",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "スーパーマーケット5",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "カードショップ5",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "パチスロ店4",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "不動産1",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
  }
 ]
