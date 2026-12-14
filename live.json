@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T22:56:38+09:00",
+ "updated_at": "2026-12-15T00:44:18+09:00",
  "live": {
   "千燈ゆうひ": {
    "twitch": true
@@ -28,6 +28,9 @@
   "切嘛": {
    "twitch": true
   },
+  "天月": {
+   "twitch": true
+  },
   "dtto.": {
    "twitch": true
   },
@@ -53,9 +56,6 @@
    "twitch": true
   },
   "まるたけ": {
-   "twitch": true
-  },
-  "ボドカ": {
    "twitch": true
   },
   "焼きパン": {
@@ -136,9 +136,6 @@
   "寧々丸": {
    "twitch": true
   },
-  "蛇足": {
-   "twitch": true
-  },
   "金豚きょー": {
    "twitch": true
   },
@@ -171,6 +168,9 @@
   },
   "赤見かるび": {
    "twitch": true
+  },
+  "九里詠太": {
+   "youtube": "https://www.youtube.com/watch?v=LgM1geVz6oQ"
   },
   "kinako": {
    "twitch": true
