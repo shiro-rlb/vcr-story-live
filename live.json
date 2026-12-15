@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-15T18:32:15+09:00",
+ "updated_at": "2026-12-15T20:11:35+09:00",
  "live": {
   "白波らむね": {
    "twitch": true
   },
-  "緋月ゆい": {
-   "youtube": "https://www.youtube.com/watch?v=MT0XPW18j-E"
+  "柊ツルギ": {
+   "twitch": true
   },
   "VanilLa": {
    "twitch": true
@@ -31,7 +31,13 @@
   "とおこ": {
    "twitch": true
   },
+  "ろぜっくぴん": {
+   "twitch": true
+  },
   "巫神こん": {
+   "twitch": true
+  },
+  "天鬼ぷるる": {
    "twitch": true
   },
   "釈迦（SHAKA）": {
@@ -46,6 +52,12 @@
   "まるたけ": {
    "twitch": true
   },
+  "焼きパン": {
+   "twitch": true
+  },
+  "鈴木ノリアキ": {
+   "twitch": true
+  },
   "日ノ隈らん": {
    "twitch": true
   },
@@ -56,6 +68,9 @@
    "twitch": true
   },
   "トントン": {
+   "twitch": true
+  },
+  "Pepper": {
    "twitch": true
   },
   "Sasatikk": {
@@ -70,10 +85,19 @@
   "rpr": {
    "twitch": true
   },
+  "かんせる": {
+   "twitch": true
+  },
+  "けっつん": {
+   "twitch": true
+  },
   "しろまんた": {
    "twitch": true
   },
   "たかやスペシャル": {
+   "twitch": true
+  },
+  "ちーの": {
    "twitch": true
   },
   "まいたけ": {
@@ -94,10 +118,19 @@
   "蛇足": {
    "twitch": true
   },
+  "金豚きょー": {
+   "twitch": true
+  },
   "関優太": {
    "twitch": true
   },
   "AlphaAzur": {
+   "twitch": true
+  },
+  "Day1": {
+   "twitch": true
+  },
+  "二十日ネル": {
    "twitch": true
   },
   "NIRU": {
@@ -112,10 +145,16 @@
   "赤見かるび": {
    "twitch": true
   },
+  "kinako": {
+   "twitch": true
+  },
   "KAWAII CLUB": {
    "twitch": true
   },
   "くろのん": {
+   "twitch": true
+  },
+  "やしろあい": {
    "twitch": true
   }
  }
