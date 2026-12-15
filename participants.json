@@ -2738,5 +2738,95 @@
   "twitch_login": null,
   "youtube_key": null,
   "icon_url": null
+ },
+ {
+  "name": "にじさんじ30",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "REJECT10",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "RIDDLE7",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "ミリプロ6",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "救急隊17",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "メカニック14",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "飲食店31",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "スーパーマーケット19",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "タクシー3",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
  }
 ]
