@@ -1,8 +1,17 @@
 {
- "updated_at": "2026-12-16T12:56:54+09:00",
+ "updated_at": "2026-12-16T13:34:43+09:00",
  "live": {
+  "Alelu": {
+   "youtube": "https://www.youtube.com/watch?v=e3gyKr7rJco"
+  },
+  "アバン・ギャルド": {
+   "youtube": "https://www.youtube.com/watch?v=jodvZan-LLY"
+  },
   "蛇足": {
    "twitch": true
+  },
+  "Axel Syrios": {
+   "youtube": "https://www.youtube.com/watch?v=QgyIry9m-XY"
   }
  }
 }
