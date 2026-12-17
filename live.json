@@ -1,39 +1,4 @@
 {
- "updated_at": "2026-12-18T05:10:21+09:00",
- "live": {
-  "千燈ゆうひ": {
-   "twitch": true
-  },
-  "空澄セナ": {
-   "youtube": "https://www.youtube.com/watch?v=Q0KMEfOgfE0"
-  },
-  "銀城サイネ": {
-   "youtube": "https://www.youtube.com/watch?v=zITW_iEpMls"
-  },
-  "日裏クロ": {
-   "youtube": "https://www.youtube.com/watch?v=oMemIOMj5RE"
-  },
-  "釈迦（SHAKA）": {
-   "youtube": "https://www.youtube.com/watch?v=Qccg34p6nug",
-   "twitch": true
-  },
-  "ありけん": {
-   "twitch": true
-  },
-  "ばぁう": {
-   "youtube": "https://www.youtube.com/watch?v=R94PbYVk3uI"
-  },
-  "月島ごう": {
-   "youtube": "https://www.youtube.com/watch?v=agsjfhYWg2g"
-  },
-  "如月れん": {
-   "twitch": true
-  },
-  "ツキシマごう": {
-   "youtube": "https://www.youtube.com/watch?v=agsjfhYWg2g"
-  },
-  "くろのん": {
-   "twitch": true
-  }
- }
+ "updated_at": "2026-12-18T05:45:41+09:00",
+ "live": {}
 }
