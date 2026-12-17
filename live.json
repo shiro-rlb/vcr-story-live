@@ -1,7 +1,10 @@
 {
- "updated_at": "2026-12-17T15:09:03+09:00",
+ "updated_at": "2026-12-17T15:59:42+09:00",
  "live": {
   "巫神こん": {
+   "twitch": true
+  },
+  "AlphaAzur": {
    "twitch": true
   }
  }
