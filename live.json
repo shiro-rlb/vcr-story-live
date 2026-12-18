@@ -1,8 +1,90 @@
 {
- "updated_at": "2026-12-18T19:33:53+09:00",
+ "updated_at": "2026-12-18T20:15:19+09:00",
  "live": {
+  "Meloco Kyoran": {
+   "youtube": "https://www.youtube.com/watch?v=I4qEmyuV2Dw"
+  },
+  "エクス・アルビオ": {
+   "youtube": "https://www.youtube.com/watch?v=vPgFmU9uIpU"
+  },
+  "ハユン": {
+   "youtube": "https://www.youtube.com/watch?v=rmbrb8CrVps"
+  },
+  "ローレン・イロアス": {
+   "youtube": "https://www.youtube.com/watch?v=0k4h3ZmN5Yo"
+  },
+  "伊波ライ": {
+   "youtube": "https://www.youtube.com/watch?v=tpYVr-cvjec"
+  },
+  "千凛あゆむ": {
+   "youtube": "https://www.youtube.com/watch?v=ZstU4ELheLs"
+  },
+  "叢雲カゲツ": {
+   "youtube": "https://www.youtube.com/watch?v=w-bEFk1LwkU"
+  },
+  "叶": {
+   "youtube": "https://www.youtube.com/watch?v=Q-ru7XpE__s"
+  },
+  "塚原大地": {
+   "youtube": "https://www.youtube.com/watch?v=z93FtiEW3rA"
+  },
+  "小柳ロウ": {
+   "youtube": "https://www.youtube.com/watch?v=Fxi5HVGCnL4"
+  },
+  "一ノ瀬うるは": {
+   "youtube": "https://www.youtube.com/watch?v=7wi-BaQtY1Y"
+  },
+  "千燈ゆうひ": {
+   "youtube": "https://www.youtube.com/watch?v=iaXsqBjvdNc",
+   "twitch": true
+  },
+  "橘ひなの": {
+   "youtube": "https://www.youtube.com/watch?v=5HfeTxrpoX0"
+  },
   "白波らむね": {
    "twitch": true
+  },
+  "神成きゅぴ": {
+   "youtube": "https://www.youtube.com/watch?v=ci0bpTpayWo"
+  },
+  "紫宮るな": {
+   "youtube": "https://www.youtube.com/watch?v=RA4V0QyLE-E"
+  },
+  "花芽なずな": {
+   "youtube": "https://www.youtube.com/watch?v=Ic15DWEuNFs"
+  },
+  "藍沢エマ": {
+   "youtube": "https://www.youtube.com/watch?v=uBqK0Go4hss"
+  },
+  "銀城サイネ": {
+   "youtube": "https://www.youtube.com/watch?v=E6sms1oOqFs"
+  },
+  "日裏クロ": {
+   "youtube": "https://www.youtube.com/watch?v=Ez2yKZQsFlY"
+  },
+  "渋谷ハル": {
+   "youtube": "https://www.youtube.com/watch?v=xMrUeIDUOpw"
+  },
+  "鬼ヶ谷テン": {
+   "youtube": "https://www.youtube.com/watch?v=OaFjGQF4fu0"
+  },
+  "心白てと": {
+   "youtube": "https://www.youtube.com/watch?v=FOYwjYu57mY"
+  },
+  "夕刻ロベル": {
+   "youtube": "https://www.youtube.com/watch?v=Q-NflOrctwE"
+  },
+  "夜十神封魔": {
+   "youtube": "https://www.youtube.com/watch?v=-iAd-jvYi70"
+  },
+  "Mainy": {
+   "youtube": "https://www.youtube.com/watch?v=ZMnCB4bePG0"
+  },
+  "Mondo": {
+   "youtube": "https://www.youtube.com/watch?v=HvMjD_TO7ns"
+  },
+  "Selly": {
+   "youtube": "https://www.youtube.com/watch?v=p09E_ePtnlI"
   },
   "VanilLa": {
    "twitch": true
@@ -14,6 +96,7 @@
    "twitch": true
   },
   "リグゼ": {
+   "youtube": "https://www.youtube.com/watch?v=64qhiZ5zdmY",
    "twitch": true
   },
   "切嘛": {
@@ -23,6 +106,7 @@
    "twitch": true
   },
   "釈迦（SHAKA）": {
+   "youtube": "https://www.youtube.com/watch?v=Ssv-bFSFhkU",
    "twitch": true
   },
   "あじゃ": {
@@ -34,11 +118,108 @@
   "まるたけ": {
    "twitch": true
   },
-  "日ノ隈らん": {
+  "ボドカ": {
    "twitch": true
+  },
+  "焼きパン": {
+   "twitch": true
+  },
+  "ハセシン": {
+   "youtube": "https://www.youtube.com/watch?v=6D16A_2sGds"
+  },
+  "あっきぃ": {
+   "youtube": "https://www.youtube.com/watch?v=nNuSH-6clLk"
+  },
+  "あっと": {
+   "youtube": "https://www.youtube.com/watch?v=3f2zyHfxDII"
+  },
+  "ころん": {
+   "youtube": "https://www.youtube.com/watch?v=TmYH__swCPg"
+  },
+  "そあら": {
+   "youtube": "https://www.youtube.com/watch?v=BRx8B_uFR8U"
+  },
+  "ちぐさくん": {
+   "youtube": "https://www.youtube.com/watch?v=Pg9NkD4P5Z8"
+  },
+  "はりま": {
+   "youtube": "https://www.youtube.com/watch?v=GtiUTANQMuw"
+  },
+  "ばぁう": {
+   "youtube": "https://www.youtube.com/watch?v=91UcyJZxAgA"
+  },
+  "ぷりっつ": {
+   "youtube": "https://www.youtube.com/watch?v=z8weVmnW_IM"
+  },
+  "まぜ太": {
+   "youtube": "https://www.youtube.com/watch?v=JnJw7Q1ig0Y"
+  },
+  "まひろまる。": {
+   "youtube": "https://www.youtube.com/watch?v=Xf6dRH06nLM"
+  },
+  "莉犬": {
+   "youtube": "https://www.youtube.com/watch?v=12UTYxQQtT8"
+  },
+  "ゆらぎゆら": {
+   "youtube": "https://www.youtube.com/watch?v=nfc3-dDlpJY"
+  },
+  "夕霧レイ": {
+   "youtube": "https://www.youtube.com/watch?v=EcFPTqU2xdU"
+  },
+  "コンプサウルス": {
+   "youtube": "https://www.youtube.com/watch?v=MWaXoSENYA4"
+  },
+  "山黒音玄": {
+   "youtube": "https://www.youtube.com/watch?v=0AaDsaFJTEc"
+  },
+  "日ノ隈らん": {
+   "youtube": "https://www.youtube.com/watch?v=pU_CGyuzh3Q",
+   "twitch": true
+  },
+  "日向まる": {
+   "youtube": "https://www.youtube.com/watch?v=ETZ1PGBy0CQ"
+  },
+  "春雨麗女": {
+   "youtube": "https://www.youtube.com/watch?v=5IS80Fi2cqg"
+  },
+  "望月ほぐの": {
+   "youtube": "https://www.youtube.com/watch?v=k2fJKnofJdQ"
+  },
+  "石狩あかり": {
+   "youtube": "https://www.youtube.com/watch?v=_UBXwkmvZlc"
+  },
+  "赤彩みあ": {
+   "youtube": "https://www.youtube.com/watch?v=T3UAsuPDbOM"
+  },
+  "メーメントヴァニタス": {
+   "youtube": "https://www.youtube.com/watch?v=oRPLgLLIGu8"
+  },
+  "柚原いづみ": {
+   "youtube": "https://www.youtube.com/watch?v=59rzgaCpXxE"
+  },
+  "おおはらMEN": {
+   "youtube": "https://www.youtube.com/watch?v=O2Yu9QgRl0M"
+  },
+  "どぬく": {
+   "youtube": "https://www.youtube.com/watch?v=2IZ2ngtFunM"
+  },
+  "ぺいんと": {
+   "youtube": "https://www.youtube.com/watch?v=7e4aPAVRpww"
+  },
+  "クロノア": {
+   "youtube": "https://www.youtube.com/watch?v=ZZu12YmWeP0"
   },
   "トントン": {
    "twitch": true
+  },
+  "BobSappAim": {
+   "youtube": "https://www.youtube.com/watch?v=WZaUTOQRoBk"
+  },
+  "Civ:A": {
+   "youtube": "https://www.youtube.com/watch?v=fFe6b_Apwoc"
+  },
+  "Kamito": {
+   "youtube": "https://www.youtube.com/watch?v=H4a0Wa7CyZk"
   },
   "Pepper": {
    "twitch": true
@@ -55,8 +236,17 @@
   "rpr": {
    "twitch": true
   },
+  "あかめいん": {
+   "twitch": true
+  },
   "あきピヨ": {
    "twitch": true
+  },
+  "えでん": {
+   "youtube": "https://www.youtube.com/watch?v=K3cs9TRVtlk"
+  },
+  "おなつのにびたし": {
+   "youtube": "https://www.youtube.com/watch?v=aQKIGcxNvNo"
   },
   "けっつん": {
    "twitch": true
@@ -64,8 +254,17 @@
   "けんき": {
    "twitch": true
   },
+  "しろまんた": {
+   "twitch": true
+  },
   "たかやスペシャル": {
    "twitch": true
+  },
+  "ちーの": {
+   "twitch": true
+  },
+  "ねっぴー": {
+   "youtube": "https://www.youtube.com/watch?v=HzuYj1ddM70"
   },
   "まいたけ": {
    "twitch": true
@@ -76,19 +275,36 @@
   "わきを": {
    "twitch": true
   },
+  "アバン・ギャルド": {
+   "youtube": "https://www.youtube.com/watch?v=HsWjZQ-9zDI"
+  },
+  "アマル": {
+   "youtube": "https://www.youtube.com/watch?v=ynNg6dqPbaQ"
+  },
   "ギルくん": {
    "twitch": true
   },
   "デューク": {
    "twitch": true
   },
+  "リモーネ先生": {
+   "youtube": "https://www.youtube.com/watch?v=XcnWioac5Bk"
+  },
   "宙星ぱる": {
+   "youtube": "https://www.youtube.com/watch?v=_QfkTsw0pOc",
    "twitch": true
+  },
+  "月島ごう": {
+   "youtube": "https://www.youtube.com/watch?v=7-HFAwqdfd0"
+  },
+  "歌衣メイカ": {
+   "youtube": "https://www.youtube.com/watch?v=CSKySSU0Edk"
   },
   "関優太": {
    "twitch": true
   },
   "AlphaAzur": {
+   "youtube": "https://www.youtube.com/watch?v=41EXAS6UuHg",
    "twitch": true
   },
   "Day1": {
@@ -97,17 +313,74 @@
   "二十日ネル": {
    "twitch": true
   },
+  "黒炭酸": {
+   "youtube": "https://www.youtube.com/watch?v=4_WoMiXNZfg"
+  },
   "Rainbrain": {
    "twitch": true
+  },
+  "のあ": {
+   "youtube": "https://www.youtube.com/watch?v=YnXEPhnJ5S8"
+  },
+  "イブラヒム": {
+   "youtube": "https://www.youtube.com/watch?v=jFl0hX1R7nU"
+  },
+  "ミラン・ケストレル": {
+   "youtube": "https://www.youtube.com/watch?v=gvD_BL39Um8"
+  },
+  "光葉エニ": {
+   "youtube": "https://www.youtube.com/watch?v=WRAU6LYnNQY"
+  },
+  "奏手イヅル": {
+   "youtube": "https://www.youtube.com/watch?v=8t7k4ynGTCI"
   },
   "如月れん": {
    "twitch": true
   },
+  "家入ポポ": {
+   "youtube": "https://www.youtube.com/watch?v=xZYVeurrIR0"
+  },
+  "甘音あむ": {
+   "youtube": "https://www.youtube.com/watch?v=sQ9xlUh7WCo"
+  },
+  "羽継烏有": {
+   "youtube": "https://www.youtube.com/watch?v=2lPVKpD9oLM"
+  },
+  "那和ツムグ": {
+   "youtube": "https://www.youtube.com/watch?v=i0nqzPqcapM"
+  },
+  "ツキシマごう": {
+   "youtube": "https://www.youtube.com/watch?v=7-HFAwqdfd0"
+  },
   "赤見かるび": {
    "twitch": true
   },
+  "狂蘭メロコ": {
+   "youtube": "https://www.youtube.com/watch?v=I4qEmyuV2Dw"
+  },
+  "ミン・スゥーハ": {
+   "youtube": "https://www.youtube.com/watch?v=D9V6u4sD23k"
+  },
+  "不破湊": {
+   "youtube": "https://www.youtube.com/watch?v=4z8-RiX0Pbs"
+  },
+  "九里詠太": {
+   "youtube": "https://www.youtube.com/watch?v=a0QcbL62PJE"
+  },
+  "笹木咲": {
+   "youtube": "https://www.youtube.com/watch?v=UUu8v-AlryY"
+  },
+  "酒寄颯馬": {
+   "youtube": "https://www.youtube.com/watch?v=RFH8cU6RiDA"
+  },
+  "Cpt": {
+   "youtube": "https://www.youtube.com/watch?v=6_c9zoxns40"
+  },
   "kinako": {
    "twitch": true
+  },
+  "るぅと": {
+   "youtube": "https://www.youtube.com/watch?v=rg7Tn2Ytagw"
   },
   "KAWAII CLUB": {
    "twitch": true
@@ -115,8 +388,20 @@
   "くろのん": {
    "twitch": true
   },
+  "ぐちつぼ": {
+   "youtube": "https://www.youtube.com/watch?v=PRhPGcj5Yig"
+  },
   "けんつめし": {
    "twitch": true
+  },
+  "映刻ネマ": {
+   "youtube": "https://www.youtube.com/watch?v=HaLb9O-LqYY"
+  },
+  "空跳つもり": {
+   "youtube": "https://www.youtube.com/watch?v=VCFXcugADSw"
+  },
+  "酢酸かのん": {
+   "youtube": "https://www.youtube.com/watch?v=4iDDGKDulc4"
   }
  }
 }
