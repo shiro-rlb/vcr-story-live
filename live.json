@@ -1,6 +1,9 @@
 {
- "updated_at": "2026-12-18T22:26:37+09:00",
+ "updated_at": "2026-12-18T23:14:41+09:00",
  "live": {
+  "鷹宮リオン": {
+   "twitch": true
+  },
   "千燈ゆうひ": {
    "twitch": true
   },
@@ -23,6 +26,12 @@
    "twitch": true
   },
   "とおこ": {
+   "twitch": true
+  },
+  "ろぜっくぴん": {
+   "twitch": true
+  },
+  "天鬼ぷるる": {
    "twitch": true
   },
   "釈迦（SHAKA）": {
@@ -113,6 +122,9 @@
    "twitch": true
   },
   "金豚きょー": {
+   "twitch": true
+  },
+  "関優太": {
    "twitch": true
   },
   "AlphaAzur": {
