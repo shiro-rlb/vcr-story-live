@@ -1,7 +1,16 @@
 {
- "updated_at": "2026-12-18T18:13:47+09:00",
+ "updated_at": "2026-12-18T18:57:49+09:00",
  "live": {
+  "白波らむね": {
+   "twitch": true
+  },
   "VanilLa": {
+   "twitch": true
+  },
+  "ごっちゃん@マイキー": {
+   "twitch": true
+  },
+  "とっぴー": {
    "twitch": true
   },
   "リグゼ": {
@@ -16,6 +25,9 @@
   "釈迦（SHAKA）": {
    "twitch": true
   },
+  "あじゃ": {
+   "twitch": true
+  },
   "ありけん": {
    "twitch": true
   },
@@ -26,6 +38,9 @@
    "twitch": true
   },
   "トントン": {
+   "twitch": true
+  },
+  "Pepper": {
    "twitch": true
   },
   "Sasatikk": {
@@ -46,10 +61,19 @@
   "けっつん": {
    "twitch": true
   },
+  "けんき": {
+   "twitch": true
+  },
   "たかやスペシャル": {
    "twitch": true
   },
+  "まいたけ": {
+   "twitch": true
+  },
   "ゆふな": {
+   "twitch": true
+  },
+  "わきを": {
    "twitch": true
   },
   "ギルくん": {
@@ -64,16 +88,28 @@
   "蛇足": {
    "twitch": true
   },
+  "AlphaAzur": {
+   "twitch": true
+  },
   "Day1": {
    "twitch": true
   },
+  "Rainbrain": {
+   "twitch": true
+  },
   "如月れん": {
+   "twitch": true
+  },
+  "赤見かるび": {
    "twitch": true
   },
   "kinako": {
    "twitch": true
   },
   "KAWAII CLUB": {
+   "twitch": true
+  },
+  "けんつめし": {
    "twitch": true
   }
  }
