@@ -1,4 +1,14 @@
 {
- "updated_at": "2026-12-18T15:29:54+09:00",
- "live": {}
+ "updated_at": "2026-12-18T16:40:13+09:00",
+ "live": {
+  "ボドカ": {
+   "twitch": true
+  },
+  "宙星ぱる": {
+   "twitch": true
+  },
+  "kinako": {
+   "twitch": true
+  }
+ }
 }
