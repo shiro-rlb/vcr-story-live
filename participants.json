@@ -3018,5 +3018,35 @@
   "twitch_login": null,
   "youtube_key": null,
   "icon_url": null
+ },
+ {
+  "name": "個人勢・そのほか59",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "メカニック17",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "飲食店46",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
  }
 ]
