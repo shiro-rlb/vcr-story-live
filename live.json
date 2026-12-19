@@ -1,7 +1,10 @@
 {
- "updated_at": "2026-12-19T19:23:26+09:00",
+ "updated_at": "2026-12-19T19:55:43+09:00",
  "live": {
   "白波らむね": {
+   "twitch": true
+  },
+  "柊ツルギ": {
    "twitch": true
   },
   "VanilLa": {
@@ -64,7 +67,13 @@
   "けっつん": {
    "twitch": true
   },
+  "けんき": {
+   "twitch": true
+  },
   "たかやスペシャル": {
+   "twitch": true
+  },
+  "ちーの": {
    "twitch": true
   },
   "まいたけ": {
@@ -100,6 +109,12 @@
   "Day1": {
    "twitch": true
   },
+  "二十日ネル": {
+   "twitch": true
+  },
+  "NIRU": {
+   "twitch": true
+  },
   "Rainbrain": {
    "twitch": true
   },
@@ -107,6 +122,9 @@
    "twitch": true
   },
   "kinako": {
+   "twitch": true
+  },
+  "くろのん": {
    "twitch": true
   }
  }
