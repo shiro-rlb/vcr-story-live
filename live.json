@@ -1,13 +1,31 @@
 {
- "updated_at": "2026-12-19T17:51:07+09:00",
+ "updated_at": "2026-12-19T18:23:38+09:00",
  "live": {
-  "千燈ゆうひ": {
+  "白波らむね": {
+   "twitch": true
+  },
+  "VanilLa": {
+   "twitch": true
+  },
+  "切嘛": {
+   "twitch": true
+  },
+  "とおこ": {
    "twitch": true
   },
   "巫神こん": {
    "twitch": true
   },
+  "釈迦（SHAKA）": {
+   "twitch": true
+  },
   "ありけん": {
+   "twitch": true
+  },
+  "まるたけ": {
+   "twitch": true
+  },
+  "ボドカ": {
    "twitch": true
   },
   "焼きパン": {
@@ -16,7 +34,28 @@
   "日ノ隈らん": {
    "twitch": true
   },
+  "飛良ひかり": {
+   "twitch": true
+  },
+  "Sasatikk": {
+   "twitch": true
+  },
+  "U者": {
+   "twitch": true
+  },
+  "rpr": {
+   "twitch": true
+  },
+  "あきピヨ": {
+   "twitch": true
+  },
   "たかやスペシャル": {
+   "twitch": true
+  },
+  "デューク": {
+   "twitch": true
+  },
+  "宙星ぱる": {
    "twitch": true
   },
   "寧々丸": {
@@ -28,13 +67,7 @@
   "関優太": {
    "twitch": true
   },
-  "AlphaAzur": {
-   "twitch": true
-  },
   "Day1": {
-   "twitch": true
-  },
-  "Rainbrain": {
    "twitch": true
   },
   "kinako": {
