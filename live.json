@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T20:49:30+09:00",
+ "updated_at": "2026-12-19T21:17:01+09:00",
  "live": {
   "白波らむね": {
    "twitch": true
@@ -50,6 +50,9 @@
    "twitch": true
   },
   "日ノ隈らん": {
+   "twitch": true
+  },
+  "梟雄しろや": {
    "twitch": true
   },
   "飛良ひかり": {
@@ -137,9 +140,6 @@
    "twitch": true
   },
   "kinako": {
-   "twitch": true
-  },
-  "くろのん": {
    "twitch": true
   }
  }
