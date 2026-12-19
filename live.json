@@ -1,9 +1,6 @@
 {
- "updated_at": "2026-12-20T05:17:28+09:00",
+ "updated_at": "2026-12-20T05:49:30+09:00",
  "live": {
-  "VanilLa": {
-   "twitch": true
-  },
   "ごっちゃん@マイキー": {
    "twitch": true
   },
@@ -13,16 +10,19 @@
   "切嘛": {
    "twitch": true
   },
-  "釈迦（SHAKA）": {
+  "dtto.": {
+   "twitch": true
+  },
+  "とおこ": {
+   "twitch": true
+  },
+  "巫神こん": {
    "twitch": true
   },
   "ありけん": {
    "twitch": true
   },
-  "飛良ひかり": {
-   "twitch": true
-  },
-  "けんき": {
+  "ちーの": {
    "twitch": true
   },
   "まいたけ": {
@@ -34,10 +34,10 @@
   "ギルくん": {
    "twitch": true
   },
-  "Rainbrain": {
+  "Eugeo": {
    "twitch": true
   },
-  "くろのん": {
+  "Rainbrain": {
    "twitch": true
   }
  }
