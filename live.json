@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-19T14:03:14+09:00",
+ "updated_at": "2026-12-19T14:38:33+09:00",
  "live": {
+  "千燈ゆうひ": {
+   "twitch": true
+  },
+  "焼きパン": {
+   "twitch": true
+  },
   "蛇足": {
+   "twitch": true
+  },
+  "AlphaAzur": {
+   "twitch": true
+  },
+  "Rainbrain": {
+   "twitch": true
+  },
+  "kinako": {
    "twitch": true
   }
  }
