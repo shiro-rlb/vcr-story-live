@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-19T14:38:33+09:00",
+ "updated_at": "2026-12-19T15:09:39+09:00",
  "live": {
   "千燈ゆうひ": {
+   "twitch": true
+  },
+  "巫神こん": {
+   "twitch": true
+  },
+  "ありけん": {
    "twitch": true
   },
   "焼きパン": {
@@ -11,6 +17,9 @@
    "twitch": true
   },
   "AlphaAzur": {
+   "twitch": true
+  },
+  "Day1": {
    "twitch": true
   },
   "Rainbrain": {
