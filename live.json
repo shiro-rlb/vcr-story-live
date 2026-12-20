@@ -1,7 +1,10 @@
 {
- "updated_at": "2026-12-20T16:16:43+09:00",
+ "updated_at": "2026-12-20T16:58:57+09:00",
  "live": {
   "白波らむね": {
+   "twitch": true
+  },
+  "VanilLa": {
    "twitch": true
   },
   "dtto.": {
@@ -19,9 +22,6 @@
   "しろまんた": {
    "twitch": true
   },
-  "たかやスペシャル": {
-   "twitch": true
-  },
   "ちーの": {
    "twitch": true
   },
@@ -32,9 +32,6 @@
    "twitch": true
   },
   "Day1": {
-   "twitch": true
-  },
-  "Eugeo": {
    "twitch": true
   },
   "kinako": {
