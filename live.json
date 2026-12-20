@@ -1,7 +1,10 @@
 {
- "updated_at": "2026-12-21T03:58:47+09:00",
+ "updated_at": "2026-12-21T04:33:59+09:00",
  "live": {
   "千燈ゆうひ": {
+   "twitch": true
+  },
+  "日裏クロ": {
    "twitch": true
   },
   "柊ツルギ": {
@@ -20,12 +23,6 @@
    "twitch": true
   },
   "巫神こん": {
-   "twitch": true
-  },
-  "玉餅かずよ": {
-   "twitch": true
-  },
-  "けんき": {
    "twitch": true
   },
   "まいたけ": {
