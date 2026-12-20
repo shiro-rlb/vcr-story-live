@@ -1,6 +1,9 @@
 {
- "updated_at": "2026-12-20T18:47:21+09:00",
+ "updated_at": "2026-12-20T19:15:27+09:00",
  "live": {
+  "千燈ゆうひ": {
+   "twitch": true
+  },
   "白波らむね": {
    "twitch": true
   },
@@ -25,7 +28,16 @@
   "釈迦（SHAKA）": {
    "twitch": true
   },
+  "あじゃ": {
+   "twitch": true
+  },
   "ありけん": {
+   "twitch": true
+  },
+  "まるたけ": {
+   "twitch": true
+  },
+  "ボドカ": {
    "twitch": true
   },
   "日ノ隈らん": {
@@ -94,6 +106,9 @@
   "NIRU": {
    "twitch": true
   },
+  "Rainbrain": {
+   "twitch": true
+  },
   "如月れん": {
    "twitch": true
   },
@@ -101,6 +116,9 @@
    "twitch": true
   },
   "KAWAII CLUB": {
+   "twitch": true
+  },
+  "やしろあい": {
    "twitch": true
   }
  }
