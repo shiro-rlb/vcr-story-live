@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-20T14:16:40+09:00",
+ "updated_at": "2026-12-20T14:48:44+09:00",
  "live": {
   "柊ツルギ": {
+   "twitch": true
+  },
+  "巫神こん": {
+   "twitch": true
+  },
+  "焼きパン": {
    "twitch": true
   },
   "たかやスペシャル": {
@@ -19,7 +25,7 @@
   "Eugeo": {
    "twitch": true
   },
-  "如月れん": {
+  "kinako": {
    "twitch": true
   }
  }
