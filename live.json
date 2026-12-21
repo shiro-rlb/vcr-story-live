@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T20:22:44+09:00",
+ "updated_at": "2026-12-21T21:06:34+09:00",
  "live": {
   "ごっちゃん@マイキー": {
    "twitch": true
@@ -17,6 +17,9 @@
    "twitch": true
   },
   "日ノ隈らん": {
+   "twitch": true
+  },
+  "けんき": {
    "twitch": true
   },
   "ちーの": {
@@ -37,7 +40,13 @@
   "NIRU": {
    "twitch": true
   },
+  "如月れん": {
+   "twitch": true
+  },
   "kinako": {
+   "twitch": true
+  },
+  "わいわい": {
    "twitch": true
   }
  }
