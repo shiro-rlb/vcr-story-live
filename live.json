@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-21T13:34:39+09:00",
+ "updated_at": "2026-12-21T14:34:53+09:00",
  "live": {
   "蛇足": {
+   "twitch": true
+  },
+  "AlphaAzur": {
+   "twitch": true
+  },
+  "Day1": {
+   "twitch": true
+  },
+  "Rainbrain": {
+   "twitch": true
+  },
+  "kinako": {
    "twitch": true
   }
  }
