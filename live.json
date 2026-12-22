@@ -1,19 +1,22 @@
 {
- "updated_at": "2026-12-22T16:23:13+09:00",
+ "updated_at": "2026-12-22T17:24:59+09:00",
  "live": {
-  "天鬼ぷるる": {
+  "千燈ゆうひ": {
+   "twitch": true
+  },
+  "蛇足": {
    "twitch": true
   },
   "AlphaAzur": {
+   "twitch": true
+  },
+  "Rainbrain": {
    "twitch": true
   },
   "如月れん": {
    "twitch": true
   },
   "kinako": {
-   "twitch": true
-  },
-  "わいわい": {
    "twitch": true
   }
  }
