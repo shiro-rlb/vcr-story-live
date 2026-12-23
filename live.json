@@ -1,6 +1,9 @@
 {
- "updated_at": "2026-12-23T15:10:19+09:00",
+ "updated_at": "2026-12-23T16:07:58+09:00",
  "live": {
+  "ととみっくす": {
+   "twitch": true
+  },
   "釈迦（SHAKA）": {
    "twitch": true
   },
@@ -11,6 +14,18 @@
    "twitch": true
   },
   "蛇足": {
+   "twitch": true
+  },
+  "関優太": {
+   "twitch": true
+  },
+  "AlphaAzur": {
+   "twitch": true
+  },
+  "Eugeo": {
+   "twitch": true
+  },
+  "kinako": {
    "twitch": true
   }
  }
