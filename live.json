@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-23T14:25:56+09:00",
+ "updated_at": "2026-12-23T15:10:19+09:00",
  "live": {
+  "釈迦（SHAKA）": {
+   "twitch": true
+  },
+  "ボドカ": {
+   "twitch": true
+  },
+  "たかやスペシャル": {
+   "twitch": true
+  },
   "蛇足": {
    "twitch": true
   }
