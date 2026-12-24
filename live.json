@@ -1,19 +1,23 @@
 {
- "updated_at": "2026-12-25T03:47:41+09:00",
+ "updated_at": "2026-12-25T04:29:44+09:00",
  "live": {
   "千燈ゆうひ": {
    "twitch": true
   },
+  "花芽なずな": {
+   "youtube": "https://www.youtube.com/watch?v=AyLLGYiAK3g"
+  },
+  "銀城サイネ": {
+   "youtube": "https://www.youtube.com/watch?v=qzLfAxZltgs"
+  },
   "日裏クロ": {
+   "youtube": "https://www.youtube.com/watch?v=hbYscYMT3x4",
    "twitch": true
   },
   "ごっちゃん@マイキー": {
    "twitch": true
   },
   "とっぴー": {
-   "twitch": true
-  },
-  "ととみっくす": {
    "twitch": true
   },
   "切嘛": {
@@ -25,8 +29,17 @@
   "巫神こん": {
    "twitch": true
   },
+  "折咲もしゅ": {
+   "youtube": "https://www.youtube.com/watch?v=BBA5t7fxrio"
+  },
   "ありけん": {
    "twitch": true
+  },
+  "ゆらぎゆら": {
+   "youtube": "https://www.youtube.com/watch?v=Sk2L0lVY4Sw"
+  },
+  "山黒音玄": {
+   "youtube": "https://www.youtube.com/watch?v=fd9Y8QzGkBI"
   },
   "まいたけ": {
    "twitch": true
@@ -34,14 +47,14 @@
   "ゆふな": {
    "twitch": true
   },
-  "如月れん": {
-   "twitch": true
+  "月島ごう": {
+   "youtube": "https://www.youtube.com/watch?v=DYM0sohb6Mw"
   },
-  "赤見かるび": {
-   "twitch": true
+  "ツキシマごう": {
+   "youtube": "https://www.youtube.com/watch?v=DYM0sohb6Mw"
   },
-  "くろのん": {
-   "twitch": true
+  "るぅと": {
+   "youtube": "https://www.youtube.com/watch?v=Mm9k0Lcu8AU"
   }
  }
 }
