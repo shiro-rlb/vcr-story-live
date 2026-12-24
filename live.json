@@ -1,11 +1,14 @@
 {
- "updated_at": "2026-12-25T00:58:16+09:00",
+ "updated_at": "2026-12-25T01:38:20+09:00",
  "live": {
   "千燈ゆうひ": {
    "twitch": true
   },
   "白波らむね": {
    "twitch": true
+  },
+  "神成きゅぴ": {
+   "youtube": "https://www.youtube.com/watch?v=ri880vCAVRo"
   },
   "柊ツルギ": {
    "twitch": true
@@ -53,9 +56,6 @@
    "twitch": true
   },
   "まるたけ": {
-   "twitch": true
-  },
-  "焼きパン": {
    "twitch": true
   },
   "鈴木ノリアキ": {
@@ -164,9 +164,6 @@
    "twitch": true
   },
   "けんつめし": {
-   "twitch": true
-  },
-  "やしろあい": {
    "twitch": true
   },
   "れいか＠恭チャンネル": {
