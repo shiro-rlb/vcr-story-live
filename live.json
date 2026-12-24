@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-24T14:54:42+09:00",
+ "updated_at": "2026-12-24T15:40:31+09:00",
  "live": {
+  "リグゼ": {
+   "twitch": true
+  },
   "宙星ぱる": {
    "twitch": true
   },
   "蛇足": {
-   "twitch": true
-  },
-  "Rainbrain": {
    "twitch": true
   }
  }
