@@ -3148,5 +3148,45 @@
   "twitch_login": null,
   "youtube_key": null,
   "icon_url": null
+ },
+ {
+  "name": "にじさんじ41",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "ぶいすぽっ！19",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "そのほかのチーム・事務所19",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "個人勢・そのほか65",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
  }
 ]
