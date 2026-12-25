@@ -1,4 +1,8 @@
 {
- "updated_at": "2026-12-26T07:29:09+09:00",
- "live": {}
+ "updated_at": "2026-12-26T07:59:51+09:00",
+ "live": {
+  "Rainbrain": {
+   "twitch": true
+  }
+ }
 }
