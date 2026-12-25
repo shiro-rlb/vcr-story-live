@@ -1,6 +1,9 @@
 {
- "updated_at": "2026-12-25T23:21:49+09:00",
+ "updated_at": "2026-12-26T00:04:54+09:00",
  "live": {
+  "鷹宮リオン": {
+   "twitch": true
+  },
   "千燈ゆうひ": {
    "twitch": true
   },
@@ -35,9 +38,6 @@
    "twitch": true
   },
   "釈迦（SHAKA）": {
-   "twitch": true
-  },
-  "あじゃ": {
    "twitch": true
   },
   "ありけん": {
@@ -143,6 +143,9 @@
    "twitch": true
   },
   "kinako": {
+   "twitch": true
+  },
+  "KAWAII CLUB": {
    "twitch": true
   },
   "くろのん": {
