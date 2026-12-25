@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T00:04:54+09:00",
+ "updated_at": "2026-12-26T00:44:01+09:00",
  "live": {
   "鷹宮リオン": {
    "twitch": true
@@ -38,6 +38,9 @@
    "twitch": true
   },
   "釈迦（SHAKA）": {
+   "twitch": true
+  },
+  "あじゃ": {
    "twitch": true
   },
   "ありけん": {
@@ -152,9 +155,6 @@
    "twitch": true
   },
   "けんつめし": {
-   "twitch": true
-  },
-  "やしろあい": {
    "twitch": true
   },
   "れいか＠恭チャンネル": {
