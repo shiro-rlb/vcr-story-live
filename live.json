@@ -1,7 +1,10 @@
 {
- "updated_at": "2026-12-26T18:25:05+09:00",
+ "updated_at": "2026-12-26T18:58:51+09:00",
  "live": {
   "VanilLa": {
+   "twitch": true
+  },
+  "ごっちゃん@マイキー": {
    "twitch": true
   },
   "切嘛": {
@@ -16,7 +19,13 @@
   "釈迦（SHAKA）": {
    "twitch": true
   },
+  "あじゃ": {
+   "twitch": true
+  },
   "まるたけ": {
+   "twitch": true
+  },
+  "ボドカ": {
    "twitch": true
   },
   "日ノ隈らん": {
@@ -32,6 +41,9 @@
    "twitch": true
   },
   "marunnn": {
+   "twitch": true
+  },
+  "けっつん": {
    "twitch": true
   },
   "しろまんた": {
@@ -55,9 +67,6 @@
   "蛇足": {
    "twitch": true
   },
-  "AlphaAzur": {
-   "twitch": true
-  },
   "Day1": {
    "twitch": true
   },
@@ -67,10 +76,16 @@
   "如月れん": {
    "twitch": true
   },
+  "赤見かるび": {
+   "twitch": true
+  },
   "kinako": {
    "twitch": true
   },
   "わいわい": {
+   "twitch": true
+  },
+  "くろのん": {
    "twitch": true
   },
   "やしろあい": {
