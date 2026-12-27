@@ -1,6 +1,9 @@
 {
- "updated_at": "2026-12-27T11:05:47+09:00",
+ "updated_at": "2026-12-27T11:50:00+09:00",
  "live": {
+  "VanilLa": {
+   "twitch": true
+  },
   "焼きパン": {
    "twitch": true
   },
