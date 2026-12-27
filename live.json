@@ -1,4 +1,17 @@
 {
- "updated_at": "2026-12-27T10:15:44+09:00",
- "live": {}
+ "updated_at": "2026-12-27T11:05:47+09:00",
+ "live": {
+  "焼きパン": {
+   "twitch": true
+  },
+  "たかやスペシャル": {
+   "twitch": true
+  },
+  "Day1": {
+   "twitch": true
+  },
+  "Rainbrain": {
+   "twitch": true
+  }
+ }
 }
