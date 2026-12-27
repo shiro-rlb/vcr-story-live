@@ -1,13 +1,22 @@
 {
- "updated_at": "2026-12-27T11:50:00+09:00",
+ "updated_at": "2026-12-27T12:32:24+09:00",
  "live": {
   "VanilLa": {
+   "twitch": true
+  },
+  "リグゼ": {
    "twitch": true
   },
   "焼きパン": {
    "twitch": true
   },
+  "Sasatikk": {
+   "twitch": true
+  },
   "たかやスペシャル": {
+   "twitch": true
+  },
+  "蛇足": {
    "twitch": true
   },
   "Day1": {
