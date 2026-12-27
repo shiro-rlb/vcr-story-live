@@ -1,10 +1,16 @@
 {
- "updated_at": "2026-12-27T14:13:53+09:00",
+ "updated_at": "2026-12-27T14:54:13+09:00",
  "live": {
   "VanilLa": {
    "twitch": true
   },
+  "ととみっくす": {
+   "twitch": true
+  },
   "リグゼ": {
+   "twitch": true
+  },
+  "玉餅かずよ": {
    "twitch": true
   },
   "あじゃ": {
@@ -14,6 +20,12 @@
    "twitch": true
   },
   "蛇足": {
+   "twitch": true
+  },
+  "Day1": {
+   "twitch": true
+  },
+  "Rainbrain": {
    "twitch": true
   }
  }
