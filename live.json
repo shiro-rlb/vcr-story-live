@@ -1,7 +1,13 @@
 {
- "updated_at": "2026-12-27T17:55:08+09:00",
+ "updated_at": "2026-12-27T18:25:04+09:00",
  "live": {
+  "ととみっくす": {
+   "twitch": true
+  },
   "リグゼ": {
+   "twitch": true
+  },
+  "切嘛": {
    "twitch": true
   },
   "dtto.": {
@@ -10,16 +16,55 @@
   "巫神こん": {
    "twitch": true
   },
+  "釈迦（SHAKA）": {
+   "twitch": true
+  },
   "鈴木ノリアキ": {
+   "twitch": true
+  },
+  "日ノ隈らん": {
+   "twitch": true
+  },
+  "飛良ひかり": {
+   "twitch": true
+  },
+  "トントン": {
+   "twitch": true
+  },
+  "Middleee": {
    "twitch": true
   },
   "Sasatikk": {
    "twitch": true
   },
-  "けんき": {
+  "U者": {
+   "twitch": true
+  },
+  "marunnn": {
+   "twitch": true
+  },
+  "rpr": {
+   "twitch": true
+  },
+  "あきピヨ": {
+   "twitch": true
+  },
+  "しろまんた": {
+   "twitch": true
+  },
+  "わきを": {
+   "twitch": true
+  },
+  "ギルくん": {
    "twitch": true
   },
   "デューク": {
+   "twitch": true
+  },
+  "宙星ぱる": {
+   "twitch": true
+  },
+  "寧々丸": {
    "twitch": true
   },
   "蛇足": {
@@ -29,6 +74,9 @@
    "twitch": true
   },
   "Rainbrain": {
+   "twitch": true
+  },
+  "やしろあい": {
    "twitch": true
   }
  }
