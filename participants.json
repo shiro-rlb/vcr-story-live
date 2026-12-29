@@ -3268,5 +3268,25 @@
   "twitch_login": null,
   "youtube_key": null,
   "icon_url": null
+ },
+ {
+  "name": "Crazy Raccoon20",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
+ },
+ {
+  "name": "そのほかのチーム・事務所20",
+  "affiliation": null,
+  "youtube_url": null,
+  "twitch_url": null,
+  "status": "confirmed",
+  "twitch_login": null,
+  "youtube_key": null,
+  "icon_url": null
  }
 ]
