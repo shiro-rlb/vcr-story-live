@@ -1,4 +1,14 @@
 {
- "updated_at": "2026-12-30T07:46:55+09:00",
- "live": {}
+ "updated_at": "2026-12-30T12:03:09+09:00",
+ "live": {
+  "Sasatikk": {
+   "twitch": true
+  },
+  "デューク": {
+   "twitch": true
+  },
+  "関優太": {
+   "twitch": true
+  }
+ }
 }
