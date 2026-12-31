@@ -1,16 +1,40 @@
 {
- "updated_at": "2026-12-31T12:43:06+09:00",
+ "updated_at": "2026-12-31T20:37:56+09:00",
  "live": {
+  "ととみっくす": {
+   "twitch": true
+  },
+  "切嘛": {
+   "twitch": true
+  },
+  "巫神こん": {
+   "twitch": true
+  },
+  "玉餅かずよ": {
+   "twitch": true
+  },
+  "日ノ隈らん": {
+   "twitch": true
+  },
   "Sasatikk": {
    "twitch": true
   },
-  "デューク": {
+  "宙星ぱる": {
    "twitch": true
   },
   "蛇足": {
    "twitch": true
   },
   "関優太": {
+   "twitch": true
+  },
+  "Day1": {
+   "twitch": true
+  },
+  "Eugeo": {
+   "twitch": true
+  },
+  "赤見かるび": {
    "twitch": true
   }
  }
