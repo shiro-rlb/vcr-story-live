@@ -1,28 +1,40 @@
 {
- "updated_at": "2027-01-02T11:14:25+09:00",
+ "updated_at": "2027-01-02T18:11:54+09:00",
  "live": {
-  "千燈ゆうひ": {
+  "柊ツルギ": {
+   "twitch": true
+  },
+  "リグゼ": {
    "twitch": true
   },
   "ろぜっくぴん": {
    "twitch": true
   },
-  "巫神こん": {
+  "天鬼ぷるる": {
    "twitch": true
   },
-  "まるたけ": {
+  "釈迦（SHAKA）": {
    "twitch": true
   },
-  "Middleee": {
+  "Sasatikk": {
    "twitch": true
   },
-  "デューク": {
+  "ギルくん": {
+   "twitch": true
+  },
+  "蛇足": {
    "twitch": true
   },
   "関優太": {
    "twitch": true
   },
   "Rainbrain": {
+   "twitch": true
+  },
+  "赤見かるび": {
+   "twitch": true
+  },
+  "わいわい": {
    "twitch": true
   }
  }
